@@ -1,8 +1,8 @@
 {
-  "analysis_release": "v2.1.6",
+  "analysis_release": "v2.1.7",
   "workbook": {
-    "url": "https://github.com/qq492947833/tc-near-peak-moisture/releases/download/v2.1.6/Supplementary_Data_1.xlsx",
-    "sha256": "c322db0d11faf47759c5aff5f6935a06783783b1e89badc7d57973ca22412c56",
+    "url": "https://github.com/qq492947833/tc-near-peak-moisture/releases/download/v2.1.7/Supplementary_Data_1.xlsx",
+    "sha256": "560771552efb61a216e356c480db99b2a136b3c9a15702dd45ab56dae53a9395",
     "sheets": [
       "Start here",
       "Table directory",
@@ -30,12 +30,15 @@
       "MWT input anchors",
       "Land contrasts",
       "Land sample support",
-      "Land event audit"
+      "Land event audit",
+      "Short-return contrasts",
+      "Short-return support",
+      "Short-return event audit"
     ]
   },
   "csv_archive": {
-    "url": "https://github.com/qq492947833/tc-near-peak-moisture/releases/download/v2.1.6/Supplementary_Data_1_CSV.zip",
-    "sha256": "212223cc04dea8a9989652669ac18454a9fbe84b37e11ca5c41ae76f46c0936f",
+    "url": "https://github.com/qq492947833/tc-near-peak-moisture/releases/download/v2.1.7/Supplementary_Data_1_CSV.zip",
+    "sha256": "f4cf2e24429ca39a88c56e8e7f62f501837788cd240813c8460ede5e942a022f",
     "members": [
       "Figure_display_crosswalk.csv",
       "Figure_source_index.csv",
@@ -334,11 +337,18 @@
       "native/WATER_ADJ.csv",
       "README.txt",
       "SHA256SUMS.txt",
+      "land_sensitivity/land_core_contrasts.csv",
+      "land_sensitivity/land_sample_support.csv",
+      "land_sensitivity/land_event_audit.csv",
       "land_sensitivity/README.txt",
       "land_sensitivity/SHA256SUMS.txt",
-      "land_sensitivity/land_core_contrasts.csv",
-      "land_sensitivity/land_event_audit.csv",
-      "land_sensitivity/land_sample_support.csv"
+      "short_return/contrasts.csv",
+      "short_return/support.csv",
+      "short_return/event_audit.csv",
+      "short_return/entry_index.csv",
+      "short_return/amplitude_and_duration_summary.csv",
+      "short_return/README.txt",
+      "short_return/SHA256SUMS.txt"
     ]
   },
   "original_analysis_release": "v2.1.5",
@@ -346,5 +356,12 @@
     "path": "paper_2026/land_contact",
     "url": "https://github.com/qq492947833/tc-near-peak-moisture/releases/download/v2.1.6/land-contact-replay-v2.1.6.zip",
     "sha256": "6b904ab6afcd07c1fef17034d8132f7fd96d3030d76db8a66ac1fb8c57cb9ce8"
+  },
+  "previous_scientific_release": "v2.1.6",
+  "short_return_replay": {
+    "path": "paper_2026/short_return",
+    "url": "https://github.com/qq492947833/tc-near-peak-moisture/releases/download/v2.1.7/short-return-replay-v2.1.7.zip",
+    "sha256": "997e1f549dd4c397f9e18c1ff20c10a9689f3e06113ba8d9b5a6dd4fa34b76f5",
+    "entry_index": "short_return/entry_index.csv"
   }
 }

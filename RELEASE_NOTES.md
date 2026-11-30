@@ -1,3 +1,7 @@
+# v2.1.7 — Near-peak ascents of at least 12 h
+
+Supplementary Data 1 appends event identities, paired moisture and wind-matched energy estimates, and sample support for ascents from the last wind minimum to the observed return. Three event-integrated energy terms cover each qualifying ascent. The [replay code and inputs](paper_2026/short_return/README.md) reproduce the original and restricted estimates, the two six-hour event criteria and the adjustment eligibility checks.
+
 # v2.1.6 — Land-contact sensitivity
 
 This release adds a retrospective land-contact sensitivity check to the v2.1.5 statistical archive. Supplementary Data 1 includes the return-event track ledger, restrictions on the paired diagnostic samples and all six estimates with their 95% cyclone-bootstrap intervals.

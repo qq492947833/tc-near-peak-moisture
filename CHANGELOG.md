@@ -1,3 +1,7 @@
+# v2.1.7 — Near-peak ascents of at least 12 h
+
+Supplementary Data 1 appends event identities, paired moisture and wind-matched energy estimates, and sample support for ascents from the last wind minimum to the observed return. Three event-integrated energy terms cover each qualifying ascent. The [replay code and inputs](paper_2026/short_return/README.md) reproduce the original and restricted estimates, the two six-hour event criteria and the adjustment eligibility checks.
+
 # v2.1.6 — Land-contact sensitivity
 
 Supplementary Data 1 adds the event ledger, sample counts and six paired moisture and wind-matched energy estimates. The [replay package](paper_2026/land_contact/README.md) documents the native IBTrACS track checks, original matched units and cyclone bootstrap.

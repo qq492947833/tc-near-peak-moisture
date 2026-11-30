@@ -1,8 +1,8 @@
 # Cite this software version
 
 Repository: qq492947833/tc-near-peak-moisture.
-Version: v2.1.6 (26 November 2026).
-Persistent version URL: https://github.com/qq492947833/tc-near-peak-moisture/releases/tag/v2.1.6
+Version: v2.1.7 (30 November 2026).
+Persistent version URL: https://github.com/qq492947833/tc-near-peak-moisture/releases/tag/v2.1.7
 
 Use the commit shown on this Release for an exact source reference. No software
 DOI, paper DOI, publication status or additional author attribution is assigned

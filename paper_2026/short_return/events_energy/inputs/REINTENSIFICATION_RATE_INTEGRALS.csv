@@ -1,0 +1,4 @@
+variant,region,comparison,level,window,metric,unit,draw_key,estimate,ci_lower,ci_upper,n_sid,n_events,n_estimable
+joint_with_transfer,r0_300,rise_rate_integral,500-850,1,C_A_to_K,J kg-1,3311488b4e506808af6e301d,25.647546987451342,16.157526177524545,35.859461579349464,122,132,2000
+joint_with_transfer,r0_300,rise_rate_integral,500-850,1,Gamma_K_total,J kg-1,9bfabb00d05c9c87ddea0537,-8.933705635417386,-14.503710971008896,-3.8167303315396581,122,132,2000
+joint_with_transfer,r0_300,rise_rate_integral,500-850,1,vertical_input_K_Wkg,J kg-1,9d3463be51196b81fe138058,4.6716986922455588,0.82622852467987618,8.4085688481249825,122,132,2000

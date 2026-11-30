@@ -1,0 +1,13 @@
+{
+  "inputs/common_draws.npz": "e57970c95c1109129301d6f8226f5196e264d78b6e3a4ab1a888cb7528405c13",
+  "inputs/common_reference.csv": "c31477d3c6830fc35734a81509c7c62bcbad272f1e01394b46ac50ef8f80c0f4",
+  "inputs/design.json": "83812974010d49ae0df85a77b180746fe9cac5ba0992b29222f3d6efa0097c2b",
+  "inputs/event_keys.csv": "3a6476e02119c424d8506541b0bc63bb3456d5bf156554f05a9b250bf60190ac",
+  "inputs/event_windows.csv": "31e6882d7be94fa622874da80252ec5bfeb35dd87f06dd97eb4052018db0c642",
+  "inputs/flux_components.csv": "74747892fde2681875f8231036b4c8a995c383de68f47cdd8d7306138d1c636d",
+  "inputs/geographical_state_weights_design.csv": "5550402e6d5444955dcdc242c9cf59655a19e40322be142a4aec28b9b69819ab",
+  "inputs/paired_reference.csv": "8bfefcf4ac85f3b2d67abc61d3b788bc59505d1637fa77e2e034479dbee224ba",
+  "inputs/resampling.json": "12aeff41b11458925014b2eac12f6a37a3efbf3a30fd3b045d7cd43ddb8328cf",
+  "inputs/water_members.csv": "6d4caf07d1ad316908a5d2993a42b1cb9d5d63dbdcdf9aa27434246b53d3bf5b",
+  "inputs/water_values_kg.csv": "bf1070dc2cbfd0ff7ba15eaa3131b4c1a133355b9fd168de55e87e6400340a74"
+}

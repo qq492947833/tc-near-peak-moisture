@@ -1,0 +1,3 @@
+metric,original_estimate,original_ci_low,original_ci_high,original_n_sid,original_n_return_events,original_n_units,original_valid_draws
+APE,3.898006021438687,2.2911992869245013,5.594904687132754,108,115,165,2000
+C_A_to_K,0.00016733274312464075,8.59308451864731e-05,0.0002580663267655349,108,115,165,2000

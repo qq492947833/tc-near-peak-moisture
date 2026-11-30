@@ -1,8 +1,14 @@
 # Near-peak tropical cyclone departures and returns
 
-The [event figure release](https://github.com/qq492947833/tc-near-peak-moisture/releases/tag/figures-20261125-fig6-r02) contains six main and ten supplementary figures. The seven reading tables summarize event support, moisture exchange, energy diagnostics and sensitivity, and the 48-h recovery check. The illustrations, figure scripts and display mapping retain their own version. The [v2.1.6 scientific archive](https://github.com/qq492947833/tc-near-peak-moisture/releases/tag/v2.1.6) includes the v2.1.5 analyses and the retrospective land-contact sensitivity check.
+The [event figure release](https://github.com/qq492947833/tc-near-peak-moisture/releases/tag/figures-20261125-fig6-r02) contains six main and ten supplementary figures. The seven reading tables summarize event support, moisture exchange, energy diagnostics and sensitivity, and the 48-h recovery check. The illustrations, figure scripts and display mapping retain their own version. The [v2.1.7 scientific archive](https://github.com/qq492947833/tc-near-peak-moisture/releases/tag/v2.1.7) extends the original analyses and land-contact results with the event-duration sensitivity described below.
 
 [Reproduce the figures](paper_2026/near_peak_event_figures/README.md) · [Data and worksheet index](paper_2026/near_peak_event_figures/statistical_archive.json) · [Download the figure package](https://github.com/qq492947833/tc-near-peak-moisture/releases/download/figures-20261125-fig6-r02/near-peak-event-figures.zip)
+
+## Short-return sensitivity in v2.1.7
+
+Selecting events with at least 12 h from the last intervening wind minimum to the observed near-peak return retains 69 of 133 returns in 68 cyclones. The unadjusted moisture contrast retains 42 of the original 80 pairs. Wind-matched energy contrasts retain 63 cyclones, 64 returns and 114 original wind-bin pairs. Of 37 restricted common-support moisture pairs, the temporary-departure effective sample size was 9.682, below the prespecified minimum of 10. The adjusted estimates and intervals are recorded as unreportable.
+
+[Workbook](https://github.com/qq492947833/tc-near-peak-moisture/releases/download/v2.1.7/Supplementary_Data_1.xlsx) · [CSV tables and entry index](https://github.com/qq492947833/tc-near-peak-moisture/releases/download/v2.1.7/Supplementary_Data_1_CSV.zip) · [Reproduction instructions](paper_2026/short_return/README.md) · [Standalone replay](https://github.com/qq492947833/tc-near-peak-moisture/releases/download/v2.1.7/short-return-replay-v2.1.7.zip) · [Checksums](https://github.com/qq492947833/tc-near-peak-moisture/releases/download/v2.1.7/SHA256SUMS.txt)
 
 ## Land-contact sensitivity in v2.1.6
 
