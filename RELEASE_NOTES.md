@@ -1,3 +1,15 @@
+# v2.1.8 — Basin influence and wind-matched low-frequency structure
+
+Supplementary Data 1 adds three worksheets, **Basin influence**, **Lowfreq spatial contrasts** and **Basin-lowfreq support**. The original analyses, land-contact and ascent-duration records retain their identifiers. The CSV archive includes detailed support, uncertainty and the entry index.
+
+The basin analysis omits one genesis basin at a time and refits the original adjustments. Within-western-North-Pacific estimates are separate descriptive comparisons. Excluding the South Indian Ocean weakens the unadjusted export contrast and its interval includes zero. Some adjusted totals change sign. Of six energy deletion runs, five give distinct supported background comparisons.
+
+Supplementary Figure 11 compares wind-matched recovery and decay at 700 hPa in the >16 d window. Both radii retain 108 cyclones, 115 returns and 165 bin pairs. The energy contrasts are larger within 300 km. The signed reconstructed temperature contrast is larger at 300–800 km. Radial RMS differences are descriptive. The other sixteen figure sets are unchanged.
+
+[Methods, inputs and reproduction commands](https://github.com/qq492947833/tc-near-peak-moisture/tree/v2.1.8/paper_2026/basin_lowfreq)
+
+[Workbook](https://github.com/qq492947833/tc-near-peak-moisture/releases/download/v2.1.8/Supplementary_Data_1.xlsx) · [CSV archive](https://github.com/qq492947833/tc-near-peak-moisture/releases/download/v2.1.8/Supplementary_Data_1_CSV.zip) · [Replay](https://github.com/qq492947833/tc-near-peak-moisture/releases/download/v2.1.8/basin-lowfreq-replay-v2.1.8.zip) · [Figures](https://github.com/qq492947833/tc-near-peak-moisture/releases/download/v2.1.8/near-peak-event-figures.zip) · [Supplementary Figure 11](https://github.com/qq492947833/tc-near-peak-moisture/releases/download/v2.1.8/Figure_S11.pdf) · [Checksums](https://github.com/qq492947833/tc-near-peak-moisture/releases/download/v2.1.8/SHA256SUMS.txt)
+
 # v2.1.7 — Near-peak ascents of at least 12 h
 
 Supplementary Data 1 appends event identities, paired moisture and wind-matched energy estimates, and sample support for ascents from the last wind minimum to the observed return. Three event-integrated energy terms cover each qualifying ascent. The [replay code and inputs](paper_2026/short_return/README.md) reproduce the original and restricted estimates, the two six-hour event criteria and the adjustment eligibility checks.

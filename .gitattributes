@@ -6,3 +6,4 @@
 /paper_2026/near_peak_event_figures/figure_files.csv -text
 /paper_2026/land_contact/** -text
 /paper_2026/short_return/** -text
+/paper_2026/basin_lowfreq/** -text

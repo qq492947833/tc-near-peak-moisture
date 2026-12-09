@@ -1,5 +1,9 @@
 # Near-peak cyclone events: figure reproduction
 
+The v2.1.8 figure package retains these sixteen figures and adds [Supplementary Figure 11](../basin_lowfreq/README.md). The updated file manifest covers all seventeen sets. Use the earlier figure tag for its original manifest.
+
+## Earlier sixteen figures
+
 The presentation version figures-20261125-fig6-r02 uses the frozen v2.1.5 analyses of near-peak departures and returns. The reading set contains six main figures, ten supplementary figures and seven supplementary tables.
 
 Figure 1 uses a six-hourly schematic to distinguish the reference near-peak episode, the subsequent weakening and reintensification, and final decay. Figure 3 uses matched panel bounds to compare moving-boundary moisture exchange.

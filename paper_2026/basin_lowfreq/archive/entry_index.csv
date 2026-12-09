@@ -1,0 +1,1251 @@
+﻿entry_id,worksheet,excel_row,csv_file,selection
+BI-001,Basin influence,7,basin_influence.csv,baseline | ALL | original80_unweighted | gross_outward_difference | reportable
+BI-002,Basin influence,8,basin_influence.csv,baseline | ALL | original80_unweighted | outward_humidity_contribution | reportable
+BI-003,Basin influence,9,basin_influence.csv,baseline | ALL | original80_unweighted | outward_relative_motion_contribution | reportable
+BI-004,Basin influence,10,basin_influence.csv,baseline | ALL | original80_unweighted | net_inward_difference | reportable
+BI-005,Basin influence,11,basin_influence.csv,baseline | ALL | supported74_unweighted | gross_outward_difference | reportable
+BI-006,Basin influence,12,basin_influence.csv,baseline | ALL | supported74_unweighted | outward_humidity_contribution | reportable
+BI-007,Basin influence,13,basin_influence.csv,baseline | ALL | supported74_unweighted | outward_relative_motion_contribution | reportable
+BI-008,Basin influence,14,basin_influence.csv,baseline | ALL | supported74_unweighted | net_inward_difference | reportable
+BI-009,Basin influence,15,basin_influence.csv,baseline | ALL | geographical | gross_outward_difference | reportable
+BI-010,Basin influence,16,basin_influence.csv,baseline | ALL | geographical | outward_humidity_contribution | reportable
+BI-011,Basin influence,17,basin_influence.csv,baseline | ALL | geographical | outward_relative_motion_contribution | reportable
+BI-012,Basin influence,18,basin_influence.csv,baseline | ALL | geographical | net_inward_difference | reportable
+BI-013,Basin influence,19,basin_influence.csv,baseline | ALL | geographical | weight_composition | reportable
+BI-014,Basin influence,20,basin_influence.csv,baseline | ALL | geographical_state | gross_outward_difference | reportable
+BI-015,Basin influence,21,basin_influence.csv,baseline | ALL | geographical_state | outward_humidity_contribution | reportable
+BI-016,Basin influence,22,basin_influence.csv,baseline | ALL | geographical_state | outward_relative_motion_contribution | reportable
+BI-017,Basin influence,23,basin_influence.csv,baseline | ALL | geographical_state | net_inward_difference | reportable
+BI-018,Basin influence,24,basin_influence.csv,baseline | ALL | geographical_state | weight_composition | reportable
+BI-019,Basin influence,25,basin_influence.csv,leave-one-basin-out global contrast | EP | original80_unweighted | gross_outward_difference | reportable
+BI-020,Basin influence,26,basin_influence.csv,leave-one-basin-out global contrast | EP | original80_unweighted | outward_humidity_contribution | reportable
+BI-021,Basin influence,27,basin_influence.csv,leave-one-basin-out global contrast | EP | original80_unweighted | outward_relative_motion_contribution | reportable
+BI-022,Basin influence,28,basin_influence.csv,leave-one-basin-out global contrast | EP | original80_unweighted | net_inward_difference | reportable
+BI-023,Basin influence,29,basin_influence.csv,leave-one-basin-out global contrast | EP | supported74_unweighted | gross_outward_difference | reportable
+BI-024,Basin influence,30,basin_influence.csv,leave-one-basin-out global contrast | EP | supported74_unweighted | outward_humidity_contribution | reportable
+BI-025,Basin influence,31,basin_influence.csv,leave-one-basin-out global contrast | EP | supported74_unweighted | outward_relative_motion_contribution | reportable
+BI-026,Basin influence,32,basin_influence.csv,leave-one-basin-out global contrast | EP | supported74_unweighted | net_inward_difference | reportable
+BI-027,Basin influence,33,basin_influence.csv,leave-one-basin-out global contrast | EP | geographical | gross_outward_difference | reportable
+BI-028,Basin influence,34,basin_influence.csv,leave-one-basin-out global contrast | EP | geographical | outward_humidity_contribution | reportable
+BI-029,Basin influence,35,basin_influence.csv,leave-one-basin-out global contrast | EP | geographical | outward_relative_motion_contribution | reportable
+BI-030,Basin influence,36,basin_influence.csv,leave-one-basin-out global contrast | EP | geographical | net_inward_difference | reportable
+BI-031,Basin influence,37,basin_influence.csv,leave-one-basin-out global contrast | EP | geographical | weight_composition | reportable
+BI-032,Basin influence,38,basin_influence.csv,leave-one-basin-out global contrast | EP | geographical_state | gross_outward_difference | reportable
+BI-033,Basin influence,39,basin_influence.csv,leave-one-basin-out global contrast | EP | geographical_state | outward_humidity_contribution | reportable
+BI-034,Basin influence,40,basin_influence.csv,leave-one-basin-out global contrast | EP | geographical_state | outward_relative_motion_contribution | reportable
+BI-035,Basin influence,41,basin_influence.csv,leave-one-basin-out global contrast | EP | geographical_state | net_inward_difference | reportable
+BI-036,Basin influence,42,basin_influence.csv,leave-one-basin-out global contrast | EP | geographical_state | weight_composition | reportable
+BI-037,Basin influence,43,basin_influence.csv,leave-one-basin-out global contrast | NA | original80_unweighted | gross_outward_difference | reportable
+BI-038,Basin influence,44,basin_influence.csv,leave-one-basin-out global contrast | NA | original80_unweighted | outward_humidity_contribution | reportable
+BI-039,Basin influence,45,basin_influence.csv,leave-one-basin-out global contrast | NA | original80_unweighted | outward_relative_motion_contribution | reportable
+BI-040,Basin influence,46,basin_influence.csv,leave-one-basin-out global contrast | NA | original80_unweighted | net_inward_difference | reportable
+BI-041,Basin influence,47,basin_influence.csv,leave-one-basin-out global contrast | NA | supported74_unweighted | gross_outward_difference | reportable
+BI-042,Basin influence,48,basin_influence.csv,leave-one-basin-out global contrast | NA | supported74_unweighted | outward_humidity_contribution | reportable
+BI-043,Basin influence,49,basin_influence.csv,leave-one-basin-out global contrast | NA | supported74_unweighted | outward_relative_motion_contribution | reportable
+BI-044,Basin influence,50,basin_influence.csv,leave-one-basin-out global contrast | NA | supported74_unweighted | net_inward_difference | reportable
+BI-045,Basin influence,51,basin_influence.csv,leave-one-basin-out global contrast | NA | geographical | gross_outward_difference | reportable
+BI-046,Basin influence,52,basin_influence.csv,leave-one-basin-out global contrast | NA | geographical | outward_humidity_contribution | reportable
+BI-047,Basin influence,53,basin_influence.csv,leave-one-basin-out global contrast | NA | geographical | outward_relative_motion_contribution | reportable
+BI-048,Basin influence,54,basin_influence.csv,leave-one-basin-out global contrast | NA | geographical | net_inward_difference | reportable
+BI-049,Basin influence,55,basin_influence.csv,leave-one-basin-out global contrast | NA | geographical | weight_composition | reportable
+BI-050,Basin influence,56,basin_influence.csv,leave-one-basin-out global contrast | NA | geographical_state | gross_outward_difference | reportable
+BI-051,Basin influence,57,basin_influence.csv,leave-one-basin-out global contrast | NA | geographical_state | outward_humidity_contribution | reportable
+BI-052,Basin influence,58,basin_influence.csv,leave-one-basin-out global contrast | NA | geographical_state | outward_relative_motion_contribution | reportable
+BI-053,Basin influence,59,basin_influence.csv,leave-one-basin-out global contrast | NA | geographical_state | net_inward_difference | reportable
+BI-054,Basin influence,60,basin_influence.csv,leave-one-basin-out global contrast | NA | geographical_state | weight_composition | reportable
+BI-055,Basin influence,61,basin_influence.csv,leave-one-basin-out global contrast | NI | original80_unweighted | gross_outward_difference | reportable
+BI-056,Basin influence,62,basin_influence.csv,leave-one-basin-out global contrast | NI | original80_unweighted | outward_humidity_contribution | reportable
+BI-057,Basin influence,63,basin_influence.csv,leave-one-basin-out global contrast | NI | original80_unweighted | outward_relative_motion_contribution | reportable
+BI-058,Basin influence,64,basin_influence.csv,leave-one-basin-out global contrast | NI | original80_unweighted | net_inward_difference | reportable
+BI-059,Basin influence,65,basin_influence.csv,leave-one-basin-out global contrast | NI | supported74_unweighted | gross_outward_difference | not_applicable
+BI-060,Basin influence,66,basin_influence.csv,leave-one-basin-out global contrast | NI | supported74_unweighted | outward_humidity_contribution | not_applicable
+BI-061,Basin influence,67,basin_influence.csv,leave-one-basin-out global contrast | NI | supported74_unweighted | outward_relative_motion_contribution | not_applicable
+BI-062,Basin influence,68,basin_influence.csv,leave-one-basin-out global contrast | NI | supported74_unweighted | net_inward_difference | not_applicable
+BI-063,Basin influence,69,basin_influence.csv,leave-one-basin-out global contrast | NI | geographical | gross_outward_difference | not_applicable
+BI-064,Basin influence,70,basin_influence.csv,leave-one-basin-out global contrast | NI | geographical | outward_humidity_contribution | not_applicable
+BI-065,Basin influence,71,basin_influence.csv,leave-one-basin-out global contrast | NI | geographical | outward_relative_motion_contribution | not_applicable
+BI-066,Basin influence,72,basin_influence.csv,leave-one-basin-out global contrast | NI | geographical | net_inward_difference | not_applicable
+BI-067,Basin influence,73,basin_influence.csv,leave-one-basin-out global contrast | NI | geographical | weight_composition | not_applicable
+BI-068,Basin influence,74,basin_influence.csv,leave-one-basin-out global contrast | NI | geographical_state | gross_outward_difference | not_applicable
+BI-069,Basin influence,75,basin_influence.csv,leave-one-basin-out global contrast | NI | geographical_state | outward_humidity_contribution | not_applicable
+BI-070,Basin influence,76,basin_influence.csv,leave-one-basin-out global contrast | NI | geographical_state | outward_relative_motion_contribution | not_applicable
+BI-071,Basin influence,77,basin_influence.csv,leave-one-basin-out global contrast | NI | geographical_state | net_inward_difference | not_applicable
+BI-072,Basin influence,78,basin_influence.csv,leave-one-basin-out global contrast | NI | geographical_state | weight_composition | not_applicable
+BI-073,Basin influence,79,basin_influence.csv,leave-one-basin-out global contrast | SA | original80_unweighted | gross_outward_difference | not_applicable
+BI-074,Basin influence,80,basin_influence.csv,leave-one-basin-out global contrast | SA | original80_unweighted | outward_humidity_contribution | not_applicable
+BI-075,Basin influence,81,basin_influence.csv,leave-one-basin-out global contrast | SA | original80_unweighted | outward_relative_motion_contribution | not_applicable
+BI-076,Basin influence,82,basin_influence.csv,leave-one-basin-out global contrast | SA | original80_unweighted | net_inward_difference | not_applicable
+BI-077,Basin influence,83,basin_influence.csv,leave-one-basin-out global contrast | SA | supported74_unweighted | gross_outward_difference | not_applicable
+BI-078,Basin influence,84,basin_influence.csv,leave-one-basin-out global contrast | SA | supported74_unweighted | outward_humidity_contribution | not_applicable
+BI-079,Basin influence,85,basin_influence.csv,leave-one-basin-out global contrast | SA | supported74_unweighted | outward_relative_motion_contribution | not_applicable
+BI-080,Basin influence,86,basin_influence.csv,leave-one-basin-out global contrast | SA | supported74_unweighted | net_inward_difference | not_applicable
+BI-081,Basin influence,87,basin_influence.csv,leave-one-basin-out global contrast | SA | geographical | gross_outward_difference | not_applicable
+BI-082,Basin influence,88,basin_influence.csv,leave-one-basin-out global contrast | SA | geographical | outward_humidity_contribution | not_applicable
+BI-083,Basin influence,89,basin_influence.csv,leave-one-basin-out global contrast | SA | geographical | outward_relative_motion_contribution | not_applicable
+BI-084,Basin influence,90,basin_influence.csv,leave-one-basin-out global contrast | SA | geographical | net_inward_difference | not_applicable
+BI-085,Basin influence,91,basin_influence.csv,leave-one-basin-out global contrast | SA | geographical | weight_composition | not_applicable
+BI-086,Basin influence,92,basin_influence.csv,leave-one-basin-out global contrast | SA | geographical_state | gross_outward_difference | not_applicable
+BI-087,Basin influence,93,basin_influence.csv,leave-one-basin-out global contrast | SA | geographical_state | outward_humidity_contribution | not_applicable
+BI-088,Basin influence,94,basin_influence.csv,leave-one-basin-out global contrast | SA | geographical_state | outward_relative_motion_contribution | not_applicable
+BI-089,Basin influence,95,basin_influence.csv,leave-one-basin-out global contrast | SA | geographical_state | net_inward_difference | not_applicable
+BI-090,Basin influence,96,basin_influence.csv,leave-one-basin-out global contrast | SA | geographical_state | weight_composition | not_applicable
+BI-091,Basin influence,97,basin_influence.csv,leave-one-basin-out global contrast | SI | original80_unweighted | gross_outward_difference | reportable
+BI-092,Basin influence,98,basin_influence.csv,leave-one-basin-out global contrast | SI | original80_unweighted | outward_humidity_contribution | reportable
+BI-093,Basin influence,99,basin_influence.csv,leave-one-basin-out global contrast | SI | original80_unweighted | outward_relative_motion_contribution | reportable
+BI-094,Basin influence,100,basin_influence.csv,leave-one-basin-out global contrast | SI | original80_unweighted | net_inward_difference | reportable
+BI-095,Basin influence,101,basin_influence.csv,leave-one-basin-out global contrast | SI | supported74_unweighted | gross_outward_difference | reportable
+BI-096,Basin influence,102,basin_influence.csv,leave-one-basin-out global contrast | SI | supported74_unweighted | outward_humidity_contribution | reportable
+BI-097,Basin influence,103,basin_influence.csv,leave-one-basin-out global contrast | SI | supported74_unweighted | outward_relative_motion_contribution | reportable
+BI-098,Basin influence,104,basin_influence.csv,leave-one-basin-out global contrast | SI | supported74_unweighted | net_inward_difference | reportable
+BI-099,Basin influence,105,basin_influence.csv,leave-one-basin-out global contrast | SI | geographical | gross_outward_difference | reportable
+BI-100,Basin influence,106,basin_influence.csv,leave-one-basin-out global contrast | SI | geographical | outward_humidity_contribution | reportable
+BI-101,Basin influence,107,basin_influence.csv,leave-one-basin-out global contrast | SI | geographical | outward_relative_motion_contribution | reportable
+BI-102,Basin influence,108,basin_influence.csv,leave-one-basin-out global contrast | SI | geographical | net_inward_difference | reportable
+BI-103,Basin influence,109,basin_influence.csv,leave-one-basin-out global contrast | SI | geographical | weight_composition | reportable
+BI-104,Basin influence,110,basin_influence.csv,leave-one-basin-out global contrast | SI | geographical_state | gross_outward_difference | reportable
+BI-105,Basin influence,111,basin_influence.csv,leave-one-basin-out global contrast | SI | geographical_state | outward_humidity_contribution | reportable
+BI-106,Basin influence,112,basin_influence.csv,leave-one-basin-out global contrast | SI | geographical_state | outward_relative_motion_contribution | reportable
+BI-107,Basin influence,113,basin_influence.csv,leave-one-basin-out global contrast | SI | geographical_state | net_inward_difference | reportable
+BI-108,Basin influence,114,basin_influence.csv,leave-one-basin-out global contrast | SI | geographical_state | weight_composition | reportable
+BI-109,Basin influence,115,basin_influence.csv,leave-one-basin-out global contrast | SP | original80_unweighted | gross_outward_difference | reportable
+BI-110,Basin influence,116,basin_influence.csv,leave-one-basin-out global contrast | SP | original80_unweighted | outward_humidity_contribution | reportable
+BI-111,Basin influence,117,basin_influence.csv,leave-one-basin-out global contrast | SP | original80_unweighted | outward_relative_motion_contribution | reportable
+BI-112,Basin influence,118,basin_influence.csv,leave-one-basin-out global contrast | SP | original80_unweighted | net_inward_difference | reportable
+BI-113,Basin influence,119,basin_influence.csv,leave-one-basin-out global contrast | SP | supported74_unweighted | gross_outward_difference | not_applicable
+BI-114,Basin influence,120,basin_influence.csv,leave-one-basin-out global contrast | SP | supported74_unweighted | outward_humidity_contribution | not_applicable
+BI-115,Basin influence,121,basin_influence.csv,leave-one-basin-out global contrast | SP | supported74_unweighted | outward_relative_motion_contribution | not_applicable
+BI-116,Basin influence,122,basin_influence.csv,leave-one-basin-out global contrast | SP | supported74_unweighted | net_inward_difference | not_applicable
+BI-117,Basin influence,123,basin_influence.csv,leave-one-basin-out global contrast | SP | geographical | gross_outward_difference | not_applicable
+BI-118,Basin influence,124,basin_influence.csv,leave-one-basin-out global contrast | SP | geographical | outward_humidity_contribution | not_applicable
+BI-119,Basin influence,125,basin_influence.csv,leave-one-basin-out global contrast | SP | geographical | outward_relative_motion_contribution | not_applicable
+BI-120,Basin influence,126,basin_influence.csv,leave-one-basin-out global contrast | SP | geographical | net_inward_difference | not_applicable
+BI-121,Basin influence,127,basin_influence.csv,leave-one-basin-out global contrast | SP | geographical | weight_composition | not_applicable
+BI-122,Basin influence,128,basin_influence.csv,leave-one-basin-out global contrast | SP | geographical_state | gross_outward_difference | not_applicable
+BI-123,Basin influence,129,basin_influence.csv,leave-one-basin-out global contrast | SP | geographical_state | outward_humidity_contribution | not_applicable
+BI-124,Basin influence,130,basin_influence.csv,leave-one-basin-out global contrast | SP | geographical_state | outward_relative_motion_contribution | not_applicable
+BI-125,Basin influence,131,basin_influence.csv,leave-one-basin-out global contrast | SP | geographical_state | net_inward_difference | not_applicable
+BI-126,Basin influence,132,basin_influence.csv,leave-one-basin-out global contrast | SP | geographical_state | weight_composition | not_applicable
+BI-127,Basin influence,133,basin_influence.csv,leave-WP-out global contrast | WP | original80_unweighted | gross_outward_difference | reportable
+BI-128,Basin influence,134,basin_influence.csv,leave-WP-out global contrast | WP | original80_unweighted | outward_humidity_contribution | reportable
+BI-129,Basin influence,135,basin_influence.csv,leave-WP-out global contrast | WP | original80_unweighted | outward_relative_motion_contribution | reportable
+BI-130,Basin influence,136,basin_influence.csv,leave-WP-out global contrast | WP | original80_unweighted | net_inward_difference | reportable
+BI-131,Basin influence,137,basin_influence.csv,leave-WP-out global contrast | WP | supported74_unweighted | gross_outward_difference | reportable
+BI-132,Basin influence,138,basin_influence.csv,leave-WP-out global contrast | WP | supported74_unweighted | outward_humidity_contribution | reportable
+BI-133,Basin influence,139,basin_influence.csv,leave-WP-out global contrast | WP | supported74_unweighted | outward_relative_motion_contribution | reportable
+BI-134,Basin influence,140,basin_influence.csv,leave-WP-out global contrast | WP | supported74_unweighted | net_inward_difference | reportable
+BI-135,Basin influence,141,basin_influence.csv,leave-WP-out global contrast | WP | geographical | gross_outward_difference | reportable
+BI-136,Basin influence,142,basin_influence.csv,leave-WP-out global contrast | WP | geographical | outward_humidity_contribution | reportable
+BI-137,Basin influence,143,basin_influence.csv,leave-WP-out global contrast | WP | geographical | outward_relative_motion_contribution | reportable
+BI-138,Basin influence,144,basin_influence.csv,leave-WP-out global contrast | WP | geographical | net_inward_difference | reportable
+BI-139,Basin influence,145,basin_influence.csv,leave-WP-out global contrast | WP | geographical | weight_composition | reportable
+BI-140,Basin influence,146,basin_influence.csv,leave-WP-out global contrast | WP | geographical_state | gross_outward_difference | reportable
+BI-141,Basin influence,147,basin_influence.csv,leave-WP-out global contrast | WP | geographical_state | outward_humidity_contribution | reportable
+BI-142,Basin influence,148,basin_influence.csv,leave-WP-out global contrast | WP | geographical_state | outward_relative_motion_contribution | reportable
+BI-143,Basin influence,149,basin_influence.csv,leave-WP-out global contrast | WP | geographical_state | net_inward_difference | reportable
+BI-144,Basin influence,150,basin_influence.csv,leave-WP-out global contrast | WP | geographical_state | weight_composition | reportable
+BI-145,Basin influence,151,basin_influence.csv,baseline | ALL | raw | APE | reportable
+BI-146,Basin influence,152,basin_influence.csv,baseline | ALL | raw | C_A_to_K | reportable
+BI-147,Basin influence,153,basin_influence.csv,baseline | ALL | common_raw | APE | reportable
+BI-148,Basin influence,154,basin_influence.csv,baseline | ALL | common_raw | C_A_to_K | reportable
+BI-149,Basin influence,155,basin_influence.csv,baseline | ALL | background_adjusted | APE | reportable
+BI-150,Basin influence,156,basin_influence.csv,baseline | ALL | background_adjusted | C_A_to_K | reportable
+BI-151,Basin influence,157,basin_influence.csv,leave-one-basin-out global contrast | EP | raw | APE | reportable
+BI-152,Basin influence,158,basin_influence.csv,leave-one-basin-out global contrast | EP | raw | C_A_to_K | reportable
+BI-153,Basin influence,159,basin_influence.csv,leave-one-basin-out global contrast | EP | common_raw | APE | reportable
+BI-154,Basin influence,160,basin_influence.csv,leave-one-basin-out global contrast | EP | common_raw | C_A_to_K | reportable
+BI-155,Basin influence,161,basin_influence.csv,leave-one-basin-out global contrast | EP | background_adjusted | APE | reportable
+BI-156,Basin influence,162,basin_influence.csv,leave-one-basin-out global contrast | EP | background_adjusted | C_A_to_K | reportable
+BI-157,Basin influence,163,basin_influence.csv,leave-one-basin-out global contrast | NA | raw | APE | reportable
+BI-158,Basin influence,164,basin_influence.csv,leave-one-basin-out global contrast | NA | raw | C_A_to_K | reportable
+BI-159,Basin influence,165,basin_influence.csv,leave-one-basin-out global contrast | NA | common_raw | APE | reportable
+BI-160,Basin influence,166,basin_influence.csv,leave-one-basin-out global contrast | NA | common_raw | C_A_to_K | reportable
+BI-161,Basin influence,167,basin_influence.csv,leave-one-basin-out global contrast | NA | background_adjusted | APE | reportable
+BI-162,Basin influence,168,basin_influence.csv,leave-one-basin-out global contrast | NA | background_adjusted | C_A_to_K | reportable
+BI-163,Basin influence,169,basin_influence.csv,leave-one-basin-out global contrast | NI | raw | APE | reportable
+BI-164,Basin influence,170,basin_influence.csv,leave-one-basin-out global contrast | NI | raw | C_A_to_K | reportable
+BI-165,Basin influence,171,basin_influence.csv,leave-one-basin-out global contrast | NI | common_raw | APE | not_applicable
+BI-166,Basin influence,172,basin_influence.csv,leave-one-basin-out global contrast | NI | common_raw | C_A_to_K | not_applicable
+BI-167,Basin influence,173,basin_influence.csv,leave-one-basin-out global contrast | NI | background_adjusted | APE | not_applicable
+BI-168,Basin influence,174,basin_influence.csv,leave-one-basin-out global contrast | NI | background_adjusted | C_A_to_K | not_applicable
+BI-169,Basin influence,175,basin_influence.csv,leave-one-basin-out global contrast | SI | raw | APE | reportable
+BI-170,Basin influence,176,basin_influence.csv,leave-one-basin-out global contrast | SI | raw | C_A_to_K | reportable
+BI-171,Basin influence,177,basin_influence.csv,leave-one-basin-out global contrast | SI | common_raw | APE | reportable
+BI-172,Basin influence,178,basin_influence.csv,leave-one-basin-out global contrast | SI | common_raw | C_A_to_K | reportable
+BI-173,Basin influence,179,basin_influence.csv,leave-one-basin-out global contrast | SI | background_adjusted | APE | reportable
+BI-174,Basin influence,180,basin_influence.csv,leave-one-basin-out global contrast | SI | background_adjusted | C_A_to_K | reportable
+BI-175,Basin influence,181,basin_influence.csv,leave-one-basin-out global contrast | SP | raw | APE | reportable
+BI-176,Basin influence,182,basin_influence.csv,leave-one-basin-out global contrast | SP | raw | C_A_to_K | reportable
+BI-177,Basin influence,183,basin_influence.csv,leave-one-basin-out global contrast | SP | common_raw | APE | reportable
+BI-178,Basin influence,184,basin_influence.csv,leave-one-basin-out global contrast | SP | common_raw | C_A_to_K | reportable
+BI-179,Basin influence,185,basin_influence.csv,leave-one-basin-out global contrast | SP | background_adjusted | APE | reportable
+BI-180,Basin influence,186,basin_influence.csv,leave-one-basin-out global contrast | SP | background_adjusted | C_A_to_K | reportable
+BI-181,Basin influence,187,basin_influence.csv,leave-WP-out global contrast | WP | raw | APE | reportable
+BI-182,Basin influence,188,basin_influence.csv,leave-WP-out global contrast | WP | raw | C_A_to_K | reportable
+BI-183,Basin influence,189,basin_influence.csv,leave-WP-out global contrast | WP | common_raw | APE | reportable
+BI-184,Basin influence,190,basin_influence.csv,leave-WP-out global contrast | WP | common_raw | C_A_to_K | reportable
+BI-185,Basin influence,191,basin_influence.csv,leave-WP-out global contrast | WP | background_adjusted | APE | reportable
+BI-186,Basin influence,192,basin_influence.csv,leave-WP-out global contrast | WP | background_adjusted | C_A_to_K | reportable
+BI-187,Basin influence,193,basin_influence.csv,leave-one-basin-out global contrast | SA | raw | APE | not_applicable
+BI-188,Basin influence,194,basin_influence.csv,leave-one-basin-out global contrast | SA | raw | C_A_to_K | not_applicable
+BI-189,Basin influence,195,basin_influence.csv,leave-one-basin-out global contrast | SA | common_raw | APE | not_applicable
+BI-190,Basin influence,196,basin_influence.csv,leave-one-basin-out global contrast | SA | common_raw | C_A_to_K | not_applicable
+BI-191,Basin influence,197,basin_influence.csv,leave-one-basin-out global contrast | SA | background_adjusted | APE | not_applicable
+BI-192,Basin influence,198,basin_influence.csv,leave-one-basin-out global contrast | SA | background_adjusted | C_A_to_K | not_applicable
+BI-WP01,Basin influence,199,basin_influence.csv,within-WP descriptive contrast |  | unadjusted | gross_outward_difference | descriptive
+BI-WP02,Basin influence,200,basin_influence.csv,within-WP descriptive contrast |  | unadjusted | outward_humidity_contribution | descriptive
+BI-WP03,Basin influence,201,basin_influence.csv,within-WP descriptive contrast |  | unadjusted | outward_relative_motion_contribution | descriptive
+LF-E001,Lowfreq spatial contrasts,7,lowfreq_spatial_contrasts.csv,A_original | 0–300 | APE
+LF-E002,Lowfreq spatial contrasts,8,lowfreq_spatial_contrasts.csv,A_original | 0–300 | C_A_to_K
+LF-E003,Lowfreq spatial contrasts,9,lowfreq_spatial_contrasts.csv,B_common | 0–300 | APE
+LF-E004,Lowfreq spatial contrasts,10,lowfreq_spatial_contrasts.csv,C_common | 300–800 | APE
+LF-E005,Lowfreq spatial contrasts,11,lowfreq_spatial_contrasts.csv,D_paired | inner minus outer | APE
+LF-E006,Lowfreq spatial contrasts,12,lowfreq_spatial_contrasts.csv,B_common | 0–300 | C_A_to_K
+LF-E007,Lowfreq spatial contrasts,13,lowfreq_spatial_contrasts.csv,C_common | 300–800 | C_A_to_K
+LF-E008,Lowfreq spatial contrasts,14,lowfreq_spatial_contrasts.csv,D_paired | inner minus outer | C_A_to_K
+LF-T001,Lowfreq spatial contrasts,15,lowfreq_temperature_structure.csv,B_common | 0–300 | T
+LF-T002,Lowfreq spatial contrasts,16,lowfreq_temperature_structure.csv,C_common | 300–800 | T
+LF-T003,Lowfreq spatial contrasts,17,lowfreq_temperature_structure.csv,D_paired | inner minus outer | T
+LF-T004,Lowfreq spatial contrasts,18,lowfreq_temperature_structure.csv,B_common | 0–300 | RMS
+LF-T005,Lowfreq spatial contrasts,19,lowfreq_temperature_structure.csv,C_common | 300–800 | RMS
+LF-T006,Lowfreq spatial contrasts,20,lowfreq_temperature_structure.csv,D_paired | inner minus outer | RMS
+LF-T007,Lowfreq spatial contrasts,21,lowfreq_temperature_structure.csv,common | inner | pooled_RMS
+LF-T008,Lowfreq spatial contrasts,22,lowfreq_temperature_structure.csv,common | outer | pooled_RMS
+LF-T009,Lowfreq spatial contrasts,23,lowfreq_temperature_structure.csv,radial_descriptive | 0–100 | T
+LF-T010,Lowfreq spatial contrasts,24,lowfreq_temperature_structure.csv,radial_descriptive | 0–100 | RMS
+LF-T011,Lowfreq spatial contrasts,25,lowfreq_temperature_structure.csv,radial_descriptive | 100–200 | T
+LF-T012,Lowfreq spatial contrasts,26,lowfreq_temperature_structure.csv,radial_descriptive | 100–200 | RMS
+LF-T013,Lowfreq spatial contrasts,27,lowfreq_temperature_structure.csv,radial_descriptive | 200–300 | T
+LF-T014,Lowfreq spatial contrasts,28,lowfreq_temperature_structure.csv,radial_descriptive | 200–300 | RMS
+LF-T015,Lowfreq spatial contrasts,29,lowfreq_temperature_structure.csv,radial_descriptive | 300–400 | T
+LF-T016,Lowfreq spatial contrasts,30,lowfreq_temperature_structure.csv,radial_descriptive | 300–400 | RMS
+LF-T017,Lowfreq spatial contrasts,31,lowfreq_temperature_structure.csv,radial_descriptive | 400–500 | T
+LF-T018,Lowfreq spatial contrasts,32,lowfreq_temperature_structure.csv,radial_descriptive | 400–500 | RMS
+LF-T019,Lowfreq spatial contrasts,33,lowfreq_temperature_structure.csv,radial_descriptive | 500–600 | T
+LF-T020,Lowfreq spatial contrasts,34,lowfreq_temperature_structure.csv,radial_descriptive | 500–600 | RMS
+LF-T021,Lowfreq spatial contrasts,35,lowfreq_temperature_structure.csv,radial_descriptive | 600–700 | T
+LF-T022,Lowfreq spatial contrasts,36,lowfreq_temperature_structure.csv,radial_descriptive | 600–700 | RMS
+LF-T023,Lowfreq spatial contrasts,37,lowfreq_temperature_structure.csv,radial_descriptive | 700–800 | T
+LF-T024,Lowfreq spatial contrasts,38,lowfreq_temperature_structure.csv,radial_descriptive | 700–800 | RMS
+BL-S0001,Basin-lowfreq support,7,support.csv,composition | detail/sample_composition.csv | eligible | raw | genesis | all | all |  | 
+BL-S0002,Basin-lowfreq support,8,support.csv,composition | detail/sample_composition.csv | eligible | raw | genesis | genesis_basin | EP |  | 
+BL-S0003,Basin-lowfreq support,9,support.csv,composition | detail/sample_composition.csv | eligible | raw | genesis | genesis_basin | NA |  | 
+BL-S0004,Basin-lowfreq support,10,support.csv,composition | detail/sample_composition.csv | eligible | raw | genesis | genesis_basin | NI |  | 
+BL-S0005,Basin-lowfreq support,11,support.csv,composition | detail/sample_composition.csv | eligible | raw | genesis | genesis_basin | SI |  | 
+BL-S0006,Basin-lowfreq support,12,support.csv,composition | detail/sample_composition.csv | eligible | raw | genesis | genesis_basin | SP |  | 
+BL-S0007,Basin-lowfreq support,13,support.csv,composition | detail/sample_composition.csv | eligible | raw | genesis | genesis_basin | WP |  | 
+BL-S0008,Basin-lowfreq support,14,support.csv,composition | detail/sample_composition.csv | eligible | raw | genesis | actual_basin | EP |  | 
+BL-S0009,Basin-lowfreq support,15,support.csv,composition | detail/sample_composition.csv | eligible | raw | genesis | actual_basin | NA |  | 
+BL-S0010,Basin-lowfreq support,16,support.csv,composition | detail/sample_composition.csv | eligible | raw | genesis | actual_basin | NI |  | 
+BL-S0011,Basin-lowfreq support,17,support.csv,composition | detail/sample_composition.csv | eligible | raw | genesis | actual_basin | SI |  | 
+BL-S0012,Basin-lowfreq support,18,support.csv,composition | detail/sample_composition.csv | eligible | raw | genesis | actual_basin | SP |  | 
+BL-S0013,Basin-lowfreq support,19,support.csv,composition | detail/sample_composition.csv | eligible | raw | genesis | actual_basin | WP |  | 
+BL-S0014,Basin-lowfreq support,20,support.csv,composition | detail/sample_composition.csv | eligible | raw | genesis | month | 1 |  | 
+BL-S0015,Basin-lowfreq support,21,support.csv,composition | detail/sample_composition.csv | eligible | raw | genesis | month | 2 |  | 
+BL-S0016,Basin-lowfreq support,22,support.csv,composition | detail/sample_composition.csv | eligible | raw | genesis | month | 3 |  | 
+BL-S0017,Basin-lowfreq support,23,support.csv,composition | detail/sample_composition.csv | eligible | raw | genesis | month | 4 |  | 
+BL-S0018,Basin-lowfreq support,24,support.csv,composition | detail/sample_composition.csv | eligible | raw | genesis | month | 5 |  | 
+BL-S0019,Basin-lowfreq support,25,support.csv,composition | detail/sample_composition.csv | eligible | raw | genesis | month | 6 |  | 
+BL-S0020,Basin-lowfreq support,26,support.csv,composition | detail/sample_composition.csv | eligible | raw | genesis | month | 7 |  | 
+BL-S0021,Basin-lowfreq support,27,support.csv,composition | detail/sample_composition.csv | eligible | raw | genesis | month | 8 |  | 
+BL-S0022,Basin-lowfreq support,28,support.csv,composition | detail/sample_composition.csv | eligible | raw | genesis | month | 9 |  | 
+BL-S0023,Basin-lowfreq support,29,support.csv,composition | detail/sample_composition.csv | eligible | raw | genesis | month | 10 |  | 
+BL-S0024,Basin-lowfreq support,30,support.csv,composition | detail/sample_composition.csv | eligible | raw | genesis | month | 11 |  | 
+BL-S0025,Basin-lowfreq support,31,support.csv,composition | detail/sample_composition.csv | eligible | raw | genesis | month | 12 |  | 
+BL-S0026,Basin-lowfreq support,32,support.csv,composition | detail/sample_composition.csv | eligible | raw | genesis | hemisphere | N |  | 
+BL-S0027,Basin-lowfreq support,33,support.csv,composition | detail/sample_composition.csv | eligible | raw | genesis | hemisphere | S |  | 
+BL-S0028,Basin-lowfreq support,34,support.csv,composition | detail/sample_composition.csv | returns | raw | temporary | all | all |  | 
+BL-S0029,Basin-lowfreq support,35,support.csv,composition | detail/sample_composition.csv | returns | raw | temporary | genesis_basin | EP |  | 
+BL-S0030,Basin-lowfreq support,36,support.csv,composition | detail/sample_composition.csv | returns | raw | temporary | genesis_basin | NA |  | 
+BL-S0031,Basin-lowfreq support,37,support.csv,composition | detail/sample_composition.csv | returns | raw | temporary | genesis_basin | NI |  | 
+BL-S0032,Basin-lowfreq support,38,support.csv,composition | detail/sample_composition.csv | returns | raw | temporary | genesis_basin | SI |  | 
+BL-S0033,Basin-lowfreq support,39,support.csv,composition | detail/sample_composition.csv | returns | raw | temporary | genesis_basin | SP |  | 
+BL-S0034,Basin-lowfreq support,40,support.csv,composition | detail/sample_composition.csv | returns | raw | temporary | genesis_basin | WP |  | 
+BL-S0035,Basin-lowfreq support,41,support.csv,composition | detail/sample_composition.csv | returns | raw | temporary | actual_basin | EP |  | 
+BL-S0036,Basin-lowfreq support,42,support.csv,composition | detail/sample_composition.csv | returns | raw | temporary | actual_basin | NA |  | 
+BL-S0037,Basin-lowfreq support,43,support.csv,composition | detail/sample_composition.csv | returns | raw | temporary | actual_basin | NI |  | 
+BL-S0038,Basin-lowfreq support,44,support.csv,composition | detail/sample_composition.csv | returns | raw | temporary | actual_basin | SI |  | 
+BL-S0039,Basin-lowfreq support,45,support.csv,composition | detail/sample_composition.csv | returns | raw | temporary | actual_basin | SP |  | 
+BL-S0040,Basin-lowfreq support,46,support.csv,composition | detail/sample_composition.csv | returns | raw | temporary | actual_basin | WP |  | 
+BL-S0041,Basin-lowfreq support,47,support.csv,composition | detail/sample_composition.csv | returns | raw | temporary | month | 1 |  | 
+BL-S0042,Basin-lowfreq support,48,support.csv,composition | detail/sample_composition.csv | returns | raw | temporary | month | 2 |  | 
+BL-S0043,Basin-lowfreq support,49,support.csv,composition | detail/sample_composition.csv | returns | raw | temporary | month | 3 |  | 
+BL-S0044,Basin-lowfreq support,50,support.csv,composition | detail/sample_composition.csv | returns | raw | temporary | month | 4 |  | 
+BL-S0045,Basin-lowfreq support,51,support.csv,composition | detail/sample_composition.csv | returns | raw | temporary | month | 5 |  | 
+BL-S0046,Basin-lowfreq support,52,support.csv,composition | detail/sample_composition.csv | returns | raw | temporary | month | 6 |  | 
+BL-S0047,Basin-lowfreq support,53,support.csv,composition | detail/sample_composition.csv | returns | raw | temporary | month | 7 |  | 
+BL-S0048,Basin-lowfreq support,54,support.csv,composition | detail/sample_composition.csv | returns | raw | temporary | month | 8 |  | 
+BL-S0049,Basin-lowfreq support,55,support.csv,composition | detail/sample_composition.csv | returns | raw | temporary | month | 9 |  | 
+BL-S0050,Basin-lowfreq support,56,support.csv,composition | detail/sample_composition.csv | returns | raw | temporary | month | 10 |  | 
+BL-S0051,Basin-lowfreq support,57,support.csv,composition | detail/sample_composition.csv | returns | raw | temporary | month | 11 |  | 
+BL-S0052,Basin-lowfreq support,58,support.csv,composition | detail/sample_composition.csv | returns | raw | temporary | month | 12 |  | 
+BL-S0053,Basin-lowfreq support,59,support.csv,composition | detail/sample_composition.csv | returns | raw | temporary | hemisphere | N |  | 
+BL-S0054,Basin-lowfreq support,60,support.csv,composition | detail/sample_composition.csv | returns | raw | temporary | hemisphere | S |  | 
+BL-S0055,Basin-lowfreq support,61,support.csv,composition | detail/sample_composition.csv | returns | raw | final | all | all |  | 
+BL-S0056,Basin-lowfreq support,62,support.csv,composition | detail/sample_composition.csv | returns | raw | final | genesis_basin | EP |  | 
+BL-S0057,Basin-lowfreq support,63,support.csv,composition | detail/sample_composition.csv | returns | raw | final | genesis_basin | NA |  | 
+BL-S0058,Basin-lowfreq support,64,support.csv,composition | detail/sample_composition.csv | returns | raw | final | genesis_basin | NI |  | 
+BL-S0059,Basin-lowfreq support,65,support.csv,composition | detail/sample_composition.csv | returns | raw | final | genesis_basin | SI |  | 
+BL-S0060,Basin-lowfreq support,66,support.csv,composition | detail/sample_composition.csv | returns | raw | final | genesis_basin | SP |  | 
+BL-S0061,Basin-lowfreq support,67,support.csv,composition | detail/sample_composition.csv | returns | raw | final | genesis_basin | WP |  | 
+BL-S0062,Basin-lowfreq support,68,support.csv,composition | detail/sample_composition.csv | returns | raw | final | actual_basin | EP |  | 
+BL-S0063,Basin-lowfreq support,69,support.csv,composition | detail/sample_composition.csv | returns | raw | final | actual_basin | NA |  | 
+BL-S0064,Basin-lowfreq support,70,support.csv,composition | detail/sample_composition.csv | returns | raw | final | actual_basin | NI |  | 
+BL-S0065,Basin-lowfreq support,71,support.csv,composition | detail/sample_composition.csv | returns | raw | final | actual_basin | SI |  | 
+BL-S0066,Basin-lowfreq support,72,support.csv,composition | detail/sample_composition.csv | returns | raw | final | actual_basin | SP |  | 
+BL-S0067,Basin-lowfreq support,73,support.csv,composition | detail/sample_composition.csv | returns | raw | final | actual_basin | WP |  | 
+BL-S0068,Basin-lowfreq support,74,support.csv,composition | detail/sample_composition.csv | returns | raw | final | month | 1 |  | 
+BL-S0069,Basin-lowfreq support,75,support.csv,composition | detail/sample_composition.csv | returns | raw | final | month | 2 |  | 
+BL-S0070,Basin-lowfreq support,76,support.csv,composition | detail/sample_composition.csv | returns | raw | final | month | 3 |  | 
+BL-S0071,Basin-lowfreq support,77,support.csv,composition | detail/sample_composition.csv | returns | raw | final | month | 4 |  | 
+BL-S0072,Basin-lowfreq support,78,support.csv,composition | detail/sample_composition.csv | returns | raw | final | month | 5 |  | 
+BL-S0073,Basin-lowfreq support,79,support.csv,composition | detail/sample_composition.csv | returns | raw | final | month | 6 |  | 
+BL-S0074,Basin-lowfreq support,80,support.csv,composition | detail/sample_composition.csv | returns | raw | final | month | 7 |  | 
+BL-S0075,Basin-lowfreq support,81,support.csv,composition | detail/sample_composition.csv | returns | raw | final | month | 8 |  | 
+BL-S0076,Basin-lowfreq support,82,support.csv,composition | detail/sample_composition.csv | returns | raw | final | month | 9 |  | 
+BL-S0077,Basin-lowfreq support,83,support.csv,composition | detail/sample_composition.csv | returns | raw | final | month | 10 |  | 
+BL-S0078,Basin-lowfreq support,84,support.csv,composition | detail/sample_composition.csv | returns | raw | final | month | 11 |  | 
+BL-S0079,Basin-lowfreq support,85,support.csv,composition | detail/sample_composition.csv | returns | raw | final | month | 12 |  | 
+BL-S0080,Basin-lowfreq support,86,support.csv,composition | detail/sample_composition.csv | returns | raw | final | hemisphere | N |  | 
+BL-S0081,Basin-lowfreq support,87,support.csv,composition | detail/sample_composition.csv | returns | raw | final | hemisphere | S |  | 
+BL-S0082,Basin-lowfreq support,88,support.csv,composition | detail/sample_composition.csv | returns | raw | trough | all | all |  | 
+BL-S0083,Basin-lowfreq support,89,support.csv,composition | detail/sample_composition.csv | returns | raw | trough | genesis_basin | EP |  | 
+BL-S0084,Basin-lowfreq support,90,support.csv,composition | detail/sample_composition.csv | returns | raw | trough | genesis_basin | NA |  | 
+BL-S0085,Basin-lowfreq support,91,support.csv,composition | detail/sample_composition.csv | returns | raw | trough | genesis_basin | NI |  | 
+BL-S0086,Basin-lowfreq support,92,support.csv,composition | detail/sample_composition.csv | returns | raw | trough | genesis_basin | SI |  | 
+BL-S0087,Basin-lowfreq support,93,support.csv,composition | detail/sample_composition.csv | returns | raw | trough | genesis_basin | SP |  | 
+BL-S0088,Basin-lowfreq support,94,support.csv,composition | detail/sample_composition.csv | returns | raw | trough | genesis_basin | WP |  | 
+BL-S0089,Basin-lowfreq support,95,support.csv,composition | detail/sample_composition.csv | returns | raw | trough | actual_basin | EP |  | 
+BL-S0090,Basin-lowfreq support,96,support.csv,composition | detail/sample_composition.csv | returns | raw | trough | actual_basin | NA |  | 
+BL-S0091,Basin-lowfreq support,97,support.csv,composition | detail/sample_composition.csv | returns | raw | trough | actual_basin | NI |  | 
+BL-S0092,Basin-lowfreq support,98,support.csv,composition | detail/sample_composition.csv | returns | raw | trough | actual_basin | SI |  | 
+BL-S0093,Basin-lowfreq support,99,support.csv,composition | detail/sample_composition.csv | returns | raw | trough | actual_basin | SP |  | 
+BL-S0094,Basin-lowfreq support,100,support.csv,composition | detail/sample_composition.csv | returns | raw | trough | actual_basin | WP |  | 
+BL-S0095,Basin-lowfreq support,101,support.csv,composition | detail/sample_composition.csv | returns | raw | trough | month | 1 |  | 
+BL-S0096,Basin-lowfreq support,102,support.csv,composition | detail/sample_composition.csv | returns | raw | trough | month | 2 |  | 
+BL-S0097,Basin-lowfreq support,103,support.csv,composition | detail/sample_composition.csv | returns | raw | trough | month | 3 |  | 
+BL-S0098,Basin-lowfreq support,104,support.csv,composition | detail/sample_composition.csv | returns | raw | trough | month | 4 |  | 
+BL-S0099,Basin-lowfreq support,105,support.csv,composition | detail/sample_composition.csv | returns | raw | trough | month | 5 |  | 
+BL-S0100,Basin-lowfreq support,106,support.csv,composition | detail/sample_composition.csv | returns | raw | trough | month | 6 |  | 
+BL-S0101,Basin-lowfreq support,107,support.csv,composition | detail/sample_composition.csv | returns | raw | trough | month | 7 |  | 
+BL-S0102,Basin-lowfreq support,108,support.csv,composition | detail/sample_composition.csv | returns | raw | trough | month | 8 |  | 
+BL-S0103,Basin-lowfreq support,109,support.csv,composition | detail/sample_composition.csv | returns | raw | trough | month | 9 |  | 
+BL-S0104,Basin-lowfreq support,110,support.csv,composition | detail/sample_composition.csv | returns | raw | trough | month | 10 |  | 
+BL-S0105,Basin-lowfreq support,111,support.csv,composition | detail/sample_composition.csv | returns | raw | trough | month | 11 |  | 
+BL-S0106,Basin-lowfreq support,112,support.csv,composition | detail/sample_composition.csv | returns | raw | trough | month | 12 |  | 
+BL-S0107,Basin-lowfreq support,113,support.csv,composition | detail/sample_composition.csv | returns | raw | trough | hemisphere | N |  | 
+BL-S0108,Basin-lowfreq support,114,support.csv,composition | detail/sample_composition.csv | returns | raw | trough | hemisphere | S |  | 
+BL-S0109,Basin-lowfreq support,115,support.csv,composition | detail/sample_composition.csv | returns | raw | return | all | all |  | 
+BL-S0110,Basin-lowfreq support,116,support.csv,composition | detail/sample_composition.csv | returns | raw | return | genesis_basin | EP |  | 
+BL-S0111,Basin-lowfreq support,117,support.csv,composition | detail/sample_composition.csv | returns | raw | return | genesis_basin | NA |  | 
+BL-S0112,Basin-lowfreq support,118,support.csv,composition | detail/sample_composition.csv | returns | raw | return | genesis_basin | NI |  | 
+BL-S0113,Basin-lowfreq support,119,support.csv,composition | detail/sample_composition.csv | returns | raw | return | genesis_basin | SI |  | 
+BL-S0114,Basin-lowfreq support,120,support.csv,composition | detail/sample_composition.csv | returns | raw | return | genesis_basin | SP |  | 
+BL-S0115,Basin-lowfreq support,121,support.csv,composition | detail/sample_composition.csv | returns | raw | return | genesis_basin | WP |  | 
+BL-S0116,Basin-lowfreq support,122,support.csv,composition | detail/sample_composition.csv | returns | raw | return | actual_basin | EP |  | 
+BL-S0117,Basin-lowfreq support,123,support.csv,composition | detail/sample_composition.csv | returns | raw | return | actual_basin | NA |  | 
+BL-S0118,Basin-lowfreq support,124,support.csv,composition | detail/sample_composition.csv | returns | raw | return | actual_basin | NI |  | 
+BL-S0119,Basin-lowfreq support,125,support.csv,composition | detail/sample_composition.csv | returns | raw | return | actual_basin | SI |  | 
+BL-S0120,Basin-lowfreq support,126,support.csv,composition | detail/sample_composition.csv | returns | raw | return | actual_basin | SP |  | 
+BL-S0121,Basin-lowfreq support,127,support.csv,composition | detail/sample_composition.csv | returns | raw | return | actual_basin | WP |  | 
+BL-S0122,Basin-lowfreq support,128,support.csv,composition | detail/sample_composition.csv | returns | raw | return | month | 1 |  | 
+BL-S0123,Basin-lowfreq support,129,support.csv,composition | detail/sample_composition.csv | returns | raw | return | month | 2 |  | 
+BL-S0124,Basin-lowfreq support,130,support.csv,composition | detail/sample_composition.csv | returns | raw | return | month | 3 |  | 
+BL-S0125,Basin-lowfreq support,131,support.csv,composition | detail/sample_composition.csv | returns | raw | return | month | 4 |  | 
+BL-S0126,Basin-lowfreq support,132,support.csv,composition | detail/sample_composition.csv | returns | raw | return | month | 5 |  | 
+BL-S0127,Basin-lowfreq support,133,support.csv,composition | detail/sample_composition.csv | returns | raw | return | month | 6 |  | 
+BL-S0128,Basin-lowfreq support,134,support.csv,composition | detail/sample_composition.csv | returns | raw | return | month | 7 |  | 
+BL-S0129,Basin-lowfreq support,135,support.csv,composition | detail/sample_composition.csv | returns | raw | return | month | 8 |  | 
+BL-S0130,Basin-lowfreq support,136,support.csv,composition | detail/sample_composition.csv | returns | raw | return | month | 9 |  | 
+BL-S0131,Basin-lowfreq support,137,support.csv,composition | detail/sample_composition.csv | returns | raw | return | month | 10 |  | 
+BL-S0132,Basin-lowfreq support,138,support.csv,composition | detail/sample_composition.csv | returns | raw | return | month | 11 |  | 
+BL-S0133,Basin-lowfreq support,139,support.csv,composition | detail/sample_composition.csv | returns | raw | return | month | 12 |  | 
+BL-S0134,Basin-lowfreq support,140,support.csv,composition | detail/sample_composition.csv | returns | raw | return | hemisphere | N |  | 
+BL-S0135,Basin-lowfreq support,141,support.csv,composition | detail/sample_composition.csv | returns | raw | return | hemisphere | S |  | 
+BL-S0136,Basin-lowfreq support,142,support.csv,composition | detail/sample_composition.csv | energy | raw | rise | all | all |  | 
+BL-S0137,Basin-lowfreq support,143,support.csv,composition | detail/sample_composition.csv | energy | raw | rise | genesis_basin | EP |  | 
+BL-S0138,Basin-lowfreq support,144,support.csv,composition | detail/sample_composition.csv | energy | raw | rise | genesis_basin | NA |  | 
+BL-S0139,Basin-lowfreq support,145,support.csv,composition | detail/sample_composition.csv | energy | raw | rise | genesis_basin | NI |  | 
+BL-S0140,Basin-lowfreq support,146,support.csv,composition | detail/sample_composition.csv | energy | raw | rise | genesis_basin | SI |  | 
+BL-S0141,Basin-lowfreq support,147,support.csv,composition | detail/sample_composition.csv | energy | raw | rise | genesis_basin | SP |  | 
+BL-S0142,Basin-lowfreq support,148,support.csv,composition | detail/sample_composition.csv | energy | raw | rise | genesis_basin | WP |  | 
+BL-S0143,Basin-lowfreq support,149,support.csv,composition | detail/sample_composition.csv | energy | raw | rise | actual_basin | EP |  | 
+BL-S0144,Basin-lowfreq support,150,support.csv,composition | detail/sample_composition.csv | energy | raw | rise | actual_basin | NA |  | 
+BL-S0145,Basin-lowfreq support,151,support.csv,composition | detail/sample_composition.csv | energy | raw | rise | actual_basin | NI |  | 
+BL-S0146,Basin-lowfreq support,152,support.csv,composition | detail/sample_composition.csv | energy | raw | rise | actual_basin | SI |  | 
+BL-S0147,Basin-lowfreq support,153,support.csv,composition | detail/sample_composition.csv | energy | raw | rise | actual_basin | SP |  | 
+BL-S0148,Basin-lowfreq support,154,support.csv,composition | detail/sample_composition.csv | energy | raw | rise | actual_basin | WP |  | 
+BL-S0149,Basin-lowfreq support,155,support.csv,composition | detail/sample_composition.csv | energy | raw | rise | month | 1 |  | 
+BL-S0150,Basin-lowfreq support,156,support.csv,composition | detail/sample_composition.csv | energy | raw | rise | month | 2 |  | 
+BL-S0151,Basin-lowfreq support,157,support.csv,composition | detail/sample_composition.csv | energy | raw | rise | month | 3 |  | 
+BL-S0152,Basin-lowfreq support,158,support.csv,composition | detail/sample_composition.csv | energy | raw | rise | month | 4 |  | 
+BL-S0153,Basin-lowfreq support,159,support.csv,composition | detail/sample_composition.csv | energy | raw | rise | month | 5 |  | 
+BL-S0154,Basin-lowfreq support,160,support.csv,composition | detail/sample_composition.csv | energy | raw | rise | month | 6 |  | 
+BL-S0155,Basin-lowfreq support,161,support.csv,composition | detail/sample_composition.csv | energy | raw | rise | month | 7 |  | 
+BL-S0156,Basin-lowfreq support,162,support.csv,composition | detail/sample_composition.csv | energy | raw | rise | month | 8 |  | 
+BL-S0157,Basin-lowfreq support,163,support.csv,composition | detail/sample_composition.csv | energy | raw | rise | month | 9 |  | 
+BL-S0158,Basin-lowfreq support,164,support.csv,composition | detail/sample_composition.csv | energy | raw | rise | month | 10 |  | 
+BL-S0159,Basin-lowfreq support,165,support.csv,composition | detail/sample_composition.csv | energy | raw | rise | month | 11 |  | 
+BL-S0160,Basin-lowfreq support,166,support.csv,composition | detail/sample_composition.csv | energy | raw | rise | month | 12 |  | 
+BL-S0161,Basin-lowfreq support,167,support.csv,composition | detail/sample_composition.csv | energy | raw | rise | hemisphere | N |  | 
+BL-S0162,Basin-lowfreq support,168,support.csv,composition | detail/sample_composition.csv | energy | raw | rise | hemisphere | S |  | 
+BL-S0163,Basin-lowfreq support,169,support.csv,composition | detail/sample_composition.csv | energy | raw | decay | all | all |  | 
+BL-S0164,Basin-lowfreq support,170,support.csv,composition | detail/sample_composition.csv | energy | raw | decay | genesis_basin | EP |  | 
+BL-S0165,Basin-lowfreq support,171,support.csv,composition | detail/sample_composition.csv | energy | raw | decay | genesis_basin | NA |  | 
+BL-S0166,Basin-lowfreq support,172,support.csv,composition | detail/sample_composition.csv | energy | raw | decay | genesis_basin | NI |  | 
+BL-S0167,Basin-lowfreq support,173,support.csv,composition | detail/sample_composition.csv | energy | raw | decay | genesis_basin | SI |  | 
+BL-S0168,Basin-lowfreq support,174,support.csv,composition | detail/sample_composition.csv | energy | raw | decay | genesis_basin | SP |  | 
+BL-S0169,Basin-lowfreq support,175,support.csv,composition | detail/sample_composition.csv | energy | raw | decay | genesis_basin | WP |  | 
+BL-S0170,Basin-lowfreq support,176,support.csv,composition | detail/sample_composition.csv | energy | raw | decay | actual_basin | EP |  | 
+BL-S0171,Basin-lowfreq support,177,support.csv,composition | detail/sample_composition.csv | energy | raw | decay | actual_basin | NA |  | 
+BL-S0172,Basin-lowfreq support,178,support.csv,composition | detail/sample_composition.csv | energy | raw | decay | actual_basin | NI |  | 
+BL-S0173,Basin-lowfreq support,179,support.csv,composition | detail/sample_composition.csv | energy | raw | decay | actual_basin | SI |  | 
+BL-S0174,Basin-lowfreq support,180,support.csv,composition | detail/sample_composition.csv | energy | raw | decay | actual_basin | SP |  | 
+BL-S0175,Basin-lowfreq support,181,support.csv,composition | detail/sample_composition.csv | energy | raw | decay | actual_basin | WP |  | 
+BL-S0176,Basin-lowfreq support,182,support.csv,composition | detail/sample_composition.csv | energy | raw | decay | month | 1 |  | 
+BL-S0177,Basin-lowfreq support,183,support.csv,composition | detail/sample_composition.csv | energy | raw | decay | month | 2 |  | 
+BL-S0178,Basin-lowfreq support,184,support.csv,composition | detail/sample_composition.csv | energy | raw | decay | month | 3 |  | 
+BL-S0179,Basin-lowfreq support,185,support.csv,composition | detail/sample_composition.csv | energy | raw | decay | month | 4 |  | 
+BL-S0180,Basin-lowfreq support,186,support.csv,composition | detail/sample_composition.csv | energy | raw | decay | month | 5 |  | 
+BL-S0181,Basin-lowfreq support,187,support.csv,composition | detail/sample_composition.csv | energy | raw | decay | month | 6 |  | 
+BL-S0182,Basin-lowfreq support,188,support.csv,composition | detail/sample_composition.csv | energy | raw | decay | month | 7 |  | 
+BL-S0183,Basin-lowfreq support,189,support.csv,composition | detail/sample_composition.csv | energy | raw | decay | month | 8 |  | 
+BL-S0184,Basin-lowfreq support,190,support.csv,composition | detail/sample_composition.csv | energy | raw | decay | month | 9 |  | 
+BL-S0185,Basin-lowfreq support,191,support.csv,composition | detail/sample_composition.csv | energy | raw | decay | month | 10 |  | 
+BL-S0186,Basin-lowfreq support,192,support.csv,composition | detail/sample_composition.csv | energy | raw | decay | month | 11 |  | 
+BL-S0187,Basin-lowfreq support,193,support.csv,composition | detail/sample_composition.csv | energy | raw | decay | month | 12 |  | 
+BL-S0188,Basin-lowfreq support,194,support.csv,composition | detail/sample_composition.csv | energy | raw | decay | hemisphere | N |  | 
+BL-S0189,Basin-lowfreq support,195,support.csv,composition | detail/sample_composition.csv | energy | raw | decay | hemisphere | S |  | 
+BL-S0190,Basin-lowfreq support,196,support.csv,composition | detail/sample_composition.csv | energy_background | common | rise | all | all |  | 
+BL-S0191,Basin-lowfreq support,197,support.csv,composition | detail/sample_composition.csv | energy_background | common | rise | genesis_basin | EP |  | 
+BL-S0192,Basin-lowfreq support,198,support.csv,composition | detail/sample_composition.csv | energy_background | common | rise | genesis_basin | NA |  | 
+BL-S0193,Basin-lowfreq support,199,support.csv,composition | detail/sample_composition.csv | energy_background | common | rise | genesis_basin | SI |  | 
+BL-S0194,Basin-lowfreq support,200,support.csv,composition | detail/sample_composition.csv | energy_background | common | rise | genesis_basin | SP |  | 
+BL-S0195,Basin-lowfreq support,201,support.csv,composition | detail/sample_composition.csv | energy_background | common | rise | genesis_basin | WP |  | 
+BL-S0196,Basin-lowfreq support,202,support.csv,composition | detail/sample_composition.csv | energy_background | common | rise | actual_basin | EP |  | 
+BL-S0197,Basin-lowfreq support,203,support.csv,composition | detail/sample_composition.csv | energy_background | common | rise | actual_basin | NA |  | 
+BL-S0198,Basin-lowfreq support,204,support.csv,composition | detail/sample_composition.csv | energy_background | common | rise | actual_basin | NI |  | 
+BL-S0199,Basin-lowfreq support,205,support.csv,composition | detail/sample_composition.csv | energy_background | common | rise | actual_basin | SI |  | 
+BL-S0200,Basin-lowfreq support,206,support.csv,composition | detail/sample_composition.csv | energy_background | common | rise | actual_basin | SP |  | 
+BL-S0201,Basin-lowfreq support,207,support.csv,composition | detail/sample_composition.csv | energy_background | common | rise | actual_basin | WP |  | 
+BL-S0202,Basin-lowfreq support,208,support.csv,composition | detail/sample_composition.csv | energy_background | common | rise | month | 1 |  | 
+BL-S0203,Basin-lowfreq support,209,support.csv,composition | detail/sample_composition.csv | energy_background | common | rise | month | 2 |  | 
+BL-S0204,Basin-lowfreq support,210,support.csv,composition | detail/sample_composition.csv | energy_background | common | rise | month | 3 |  | 
+BL-S0205,Basin-lowfreq support,211,support.csv,composition | detail/sample_composition.csv | energy_background | common | rise | month | 4 |  | 
+BL-S0206,Basin-lowfreq support,212,support.csv,composition | detail/sample_composition.csv | energy_background | common | rise | month | 5 |  | 
+BL-S0207,Basin-lowfreq support,213,support.csv,composition | detail/sample_composition.csv | energy_background | common | rise | month | 6 |  | 
+BL-S0208,Basin-lowfreq support,214,support.csv,composition | detail/sample_composition.csv | energy_background | common | rise | month | 7 |  | 
+BL-S0209,Basin-lowfreq support,215,support.csv,composition | detail/sample_composition.csv | energy_background | common | rise | month | 8 |  | 
+BL-S0210,Basin-lowfreq support,216,support.csv,composition | detail/sample_composition.csv | energy_background | common | rise | month | 9 |  | 
+BL-S0211,Basin-lowfreq support,217,support.csv,composition | detail/sample_composition.csv | energy_background | common | rise | month | 10 |  | 
+BL-S0212,Basin-lowfreq support,218,support.csv,composition | detail/sample_composition.csv | energy_background | common | rise | month | 11 |  | 
+BL-S0213,Basin-lowfreq support,219,support.csv,composition | detail/sample_composition.csv | energy_background | common | rise | month | 12 |  | 
+BL-S0214,Basin-lowfreq support,220,support.csv,composition | detail/sample_composition.csv | energy_background | common | rise | hemisphere | N |  | 
+BL-S0215,Basin-lowfreq support,221,support.csv,composition | detail/sample_composition.csv | energy_background | common | rise | hemisphere | S |  | 
+BL-S0216,Basin-lowfreq support,222,support.csv,composition | detail/sample_composition.csv | energy_background | common | decay | all | all |  | 
+BL-S0217,Basin-lowfreq support,223,support.csv,composition | detail/sample_composition.csv | energy_background | common | decay | genesis_basin | EP |  | 
+BL-S0218,Basin-lowfreq support,224,support.csv,composition | detail/sample_composition.csv | energy_background | common | decay | genesis_basin | NA |  | 
+BL-S0219,Basin-lowfreq support,225,support.csv,composition | detail/sample_composition.csv | energy_background | common | decay | genesis_basin | SI |  | 
+BL-S0220,Basin-lowfreq support,226,support.csv,composition | detail/sample_composition.csv | energy_background | common | decay | genesis_basin | SP |  | 
+BL-S0221,Basin-lowfreq support,227,support.csv,composition | detail/sample_composition.csv | energy_background | common | decay | genesis_basin | WP |  | 
+BL-S0222,Basin-lowfreq support,228,support.csv,composition | detail/sample_composition.csv | energy_background | common | decay | actual_basin | EP |  | 
+BL-S0223,Basin-lowfreq support,229,support.csv,composition | detail/sample_composition.csv | energy_background | common | decay | actual_basin | NA |  | 
+BL-S0224,Basin-lowfreq support,230,support.csv,composition | detail/sample_composition.csv | energy_background | common | decay | actual_basin | NI |  | 
+BL-S0225,Basin-lowfreq support,231,support.csv,composition | detail/sample_composition.csv | energy_background | common | decay | actual_basin | SI |  | 
+BL-S0226,Basin-lowfreq support,232,support.csv,composition | detail/sample_composition.csv | energy_background | common | decay | actual_basin | SP |  | 
+BL-S0227,Basin-lowfreq support,233,support.csv,composition | detail/sample_composition.csv | energy_background | common | decay | actual_basin | WP |  | 
+BL-S0228,Basin-lowfreq support,234,support.csv,composition | detail/sample_composition.csv | energy_background | common | decay | month | 1 |  | 
+BL-S0229,Basin-lowfreq support,235,support.csv,composition | detail/sample_composition.csv | energy_background | common | decay | month | 2 |  | 
+BL-S0230,Basin-lowfreq support,236,support.csv,composition | detail/sample_composition.csv | energy_background | common | decay | month | 3 |  | 
+BL-S0231,Basin-lowfreq support,237,support.csv,composition | detail/sample_composition.csv | energy_background | common | decay | month | 4 |  | 
+BL-S0232,Basin-lowfreq support,238,support.csv,composition | detail/sample_composition.csv | energy_background | common | decay | month | 5 |  | 
+BL-S0233,Basin-lowfreq support,239,support.csv,composition | detail/sample_composition.csv | energy_background | common | decay | month | 6 |  | 
+BL-S0234,Basin-lowfreq support,240,support.csv,composition | detail/sample_composition.csv | energy_background | common | decay | month | 7 |  | 
+BL-S0235,Basin-lowfreq support,241,support.csv,composition | detail/sample_composition.csv | energy_background | common | decay | month | 8 |  | 
+BL-S0236,Basin-lowfreq support,242,support.csv,composition | detail/sample_composition.csv | energy_background | common | decay | month | 9 |  | 
+BL-S0237,Basin-lowfreq support,243,support.csv,composition | detail/sample_composition.csv | energy_background | common | decay | month | 10 |  | 
+BL-S0238,Basin-lowfreq support,244,support.csv,composition | detail/sample_composition.csv | energy_background | common | decay | month | 11 |  | 
+BL-S0239,Basin-lowfreq support,245,support.csv,composition | detail/sample_composition.csv | energy_background | common | decay | month | 12 |  | 
+BL-S0240,Basin-lowfreq support,246,support.csv,composition | detail/sample_composition.csv | energy_background | common | decay | hemisphere | N |  | 
+BL-S0241,Basin-lowfreq support,247,support.csv,composition | detail/sample_composition.csv | energy_background | common | decay | hemisphere | S |  | 
+BL-S0242,Basin-lowfreq support,248,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | temporary | all | all |  | 
+BL-S0243,Basin-lowfreq support,249,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | temporary | genesis_basin | EP |  | 
+BL-S0244,Basin-lowfreq support,250,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | temporary | genesis_basin | NA |  | 
+BL-S0245,Basin-lowfreq support,251,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | temporary | genesis_basin | NI |  | 
+BL-S0246,Basin-lowfreq support,252,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | temporary | genesis_basin | SI |  | 
+BL-S0247,Basin-lowfreq support,253,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | temporary | genesis_basin | SP |  | 
+BL-S0248,Basin-lowfreq support,254,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | temporary | genesis_basin | WP |  | 
+BL-S0249,Basin-lowfreq support,255,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | temporary | actual_basin | EP |  | 
+BL-S0250,Basin-lowfreq support,256,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | temporary | actual_basin | NA |  | 
+BL-S0251,Basin-lowfreq support,257,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | temporary | actual_basin | NI |  | 
+BL-S0252,Basin-lowfreq support,258,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | temporary | actual_basin | SI |  | 
+BL-S0253,Basin-lowfreq support,259,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | temporary | actual_basin | SP |  | 
+BL-S0254,Basin-lowfreq support,260,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | temporary | actual_basin | WP |  | 
+BL-S0255,Basin-lowfreq support,261,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | temporary | month | 1 |  | 
+BL-S0256,Basin-lowfreq support,262,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | temporary | month | 2 |  | 
+BL-S0257,Basin-lowfreq support,263,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | temporary | month | 3 |  | 
+BL-S0258,Basin-lowfreq support,264,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | temporary | month | 4 |  | 
+BL-S0259,Basin-lowfreq support,265,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | temporary | month | 7 |  | 
+BL-S0260,Basin-lowfreq support,266,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | temporary | month | 8 |  | 
+BL-S0261,Basin-lowfreq support,267,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | temporary | month | 9 |  | 
+BL-S0262,Basin-lowfreq support,268,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | temporary | month | 10 |  | 
+BL-S0263,Basin-lowfreq support,269,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | temporary | month | 11 |  | 
+BL-S0264,Basin-lowfreq support,270,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | temporary | month | 12 |  | 
+BL-S0265,Basin-lowfreq support,271,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | temporary | hemisphere | N |  | 
+BL-S0266,Basin-lowfreq support,272,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | temporary | hemisphere | S |  | 
+BL-S0267,Basin-lowfreq support,273,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | final | all | all |  | 
+BL-S0268,Basin-lowfreq support,274,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | final | genesis_basin | EP |  | 
+BL-S0269,Basin-lowfreq support,275,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | final | genesis_basin | NA |  | 
+BL-S0270,Basin-lowfreq support,276,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | final | genesis_basin | NI |  | 
+BL-S0271,Basin-lowfreq support,277,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | final | genesis_basin | SI |  | 
+BL-S0272,Basin-lowfreq support,278,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | final | genesis_basin | SP |  | 
+BL-S0273,Basin-lowfreq support,279,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | final | genesis_basin | WP |  | 
+BL-S0274,Basin-lowfreq support,280,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | final | actual_basin | EP |  | 
+BL-S0275,Basin-lowfreq support,281,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | final | actual_basin | NA |  | 
+BL-S0276,Basin-lowfreq support,282,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | final | actual_basin | NI |  | 
+BL-S0277,Basin-lowfreq support,283,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | final | actual_basin | SI |  | 
+BL-S0278,Basin-lowfreq support,284,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | final | actual_basin | SP |  | 
+BL-S0279,Basin-lowfreq support,285,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | final | actual_basin | WP |  | 
+BL-S0280,Basin-lowfreq support,286,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | final | month | 1 |  | 
+BL-S0281,Basin-lowfreq support,287,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | final | month | 2 |  | 
+BL-S0282,Basin-lowfreq support,288,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | final | month | 3 |  | 
+BL-S0283,Basin-lowfreq support,289,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | final | month | 4 |  | 
+BL-S0284,Basin-lowfreq support,290,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | final | month | 7 |  | 
+BL-S0285,Basin-lowfreq support,291,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | final | month | 8 |  | 
+BL-S0286,Basin-lowfreq support,292,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | final | month | 9 |  | 
+BL-S0287,Basin-lowfreq support,293,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | final | month | 10 |  | 
+BL-S0288,Basin-lowfreq support,294,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | final | month | 11 |  | 
+BL-S0289,Basin-lowfreq support,295,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | final | month | 12 |  | 
+BL-S0290,Basin-lowfreq support,296,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | final | hemisphere | N |  | 
+BL-S0291,Basin-lowfreq support,297,support.csv,composition | detail/sample_composition.csv | water_prepost | raw | final | hemisphere | S |  | 
+BL-S0292,Basin-lowfreq support,298,support.csv,composition | detail/sample_composition.csv | environment | raw | temporary | all | all |  | 
+BL-S0293,Basin-lowfreq support,299,support.csv,composition | detail/sample_composition.csv | environment | raw | temporary | genesis_basin | EP |  | 
+BL-S0294,Basin-lowfreq support,300,support.csv,composition | detail/sample_composition.csv | environment | raw | temporary | genesis_basin | NA |  | 
+BL-S0295,Basin-lowfreq support,301,support.csv,composition | detail/sample_composition.csv | environment | raw | temporary | genesis_basin | NI |  | 
+BL-S0296,Basin-lowfreq support,302,support.csv,composition | detail/sample_composition.csv | environment | raw | temporary | genesis_basin | SI |  | 
+BL-S0297,Basin-lowfreq support,303,support.csv,composition | detail/sample_composition.csv | environment | raw | temporary | genesis_basin | SP |  | 
+BL-S0298,Basin-lowfreq support,304,support.csv,composition | detail/sample_composition.csv | environment | raw | temporary | genesis_basin | WP |  | 
+BL-S0299,Basin-lowfreq support,305,support.csv,composition | detail/sample_composition.csv | environment | raw | temporary | actual_basin | EP |  | 
+BL-S0300,Basin-lowfreq support,306,support.csv,composition | detail/sample_composition.csv | environment | raw | temporary | actual_basin | NA |  | 
+BL-S0301,Basin-lowfreq support,307,support.csv,composition | detail/sample_composition.csv | environment | raw | temporary | actual_basin | NI |  | 
+BL-S0302,Basin-lowfreq support,308,support.csv,composition | detail/sample_composition.csv | environment | raw | temporary | actual_basin | SI |  | 
+BL-S0303,Basin-lowfreq support,309,support.csv,composition | detail/sample_composition.csv | environment | raw | temporary | actual_basin | SP |  | 
+BL-S0304,Basin-lowfreq support,310,support.csv,composition | detail/sample_composition.csv | environment | raw | temporary | actual_basin | WP |  | 
+BL-S0305,Basin-lowfreq support,311,support.csv,composition | detail/sample_composition.csv | environment | raw | temporary | month | 1 |  | 
+BL-S0306,Basin-lowfreq support,312,support.csv,composition | detail/sample_composition.csv | environment | raw | temporary | month | 2 |  | 
+BL-S0307,Basin-lowfreq support,313,support.csv,composition | detail/sample_composition.csv | environment | raw | temporary | month | 3 |  | 
+BL-S0308,Basin-lowfreq support,314,support.csv,composition | detail/sample_composition.csv | environment | raw | temporary | month | 4 |  | 
+BL-S0309,Basin-lowfreq support,315,support.csv,composition | detail/sample_composition.csv | environment | raw | temporary | month | 5 |  | 
+BL-S0310,Basin-lowfreq support,316,support.csv,composition | detail/sample_composition.csv | environment | raw | temporary | month | 6 |  | 
+BL-S0311,Basin-lowfreq support,317,support.csv,composition | detail/sample_composition.csv | environment | raw | temporary | month | 7 |  | 
+BL-S0312,Basin-lowfreq support,318,support.csv,composition | detail/sample_composition.csv | environment | raw | temporary | month | 8 |  | 
+BL-S0313,Basin-lowfreq support,319,support.csv,composition | detail/sample_composition.csv | environment | raw | temporary | month | 9 |  | 
+BL-S0314,Basin-lowfreq support,320,support.csv,composition | detail/sample_composition.csv | environment | raw | temporary | month | 10 |  | 
+BL-S0315,Basin-lowfreq support,321,support.csv,composition | detail/sample_composition.csv | environment | raw | temporary | month | 11 |  | 
+BL-S0316,Basin-lowfreq support,322,support.csv,composition | detail/sample_composition.csv | environment | raw | temporary | month | 12 |  | 
+BL-S0317,Basin-lowfreq support,323,support.csv,composition | detail/sample_composition.csv | environment | raw | temporary | hemisphere | N |  | 
+BL-S0318,Basin-lowfreq support,324,support.csv,composition | detail/sample_composition.csv | environment | raw | temporary | hemisphere | S |  | 
+BL-S0319,Basin-lowfreq support,325,support.csv,composition | detail/sample_composition.csv | environment | raw | final | all | all |  | 
+BL-S0320,Basin-lowfreq support,326,support.csv,composition | detail/sample_composition.csv | environment | raw | final | genesis_basin | EP |  | 
+BL-S0321,Basin-lowfreq support,327,support.csv,composition | detail/sample_composition.csv | environment | raw | final | genesis_basin | NA |  | 
+BL-S0322,Basin-lowfreq support,328,support.csv,composition | detail/sample_composition.csv | environment | raw | final | genesis_basin | NI |  | 
+BL-S0323,Basin-lowfreq support,329,support.csv,composition | detail/sample_composition.csv | environment | raw | final | genesis_basin | SI |  | 
+BL-S0324,Basin-lowfreq support,330,support.csv,composition | detail/sample_composition.csv | environment | raw | final | genesis_basin | SP |  | 
+BL-S0325,Basin-lowfreq support,331,support.csv,composition | detail/sample_composition.csv | environment | raw | final | genesis_basin | WP |  | 
+BL-S0326,Basin-lowfreq support,332,support.csv,composition | detail/sample_composition.csv | environment | raw | final | actual_basin | EP |  | 
+BL-S0327,Basin-lowfreq support,333,support.csv,composition | detail/sample_composition.csv | environment | raw | final | actual_basin | NA |  | 
+BL-S0328,Basin-lowfreq support,334,support.csv,composition | detail/sample_composition.csv | environment | raw | final | actual_basin | NI |  | 
+BL-S0329,Basin-lowfreq support,335,support.csv,composition | detail/sample_composition.csv | environment | raw | final | actual_basin | SI |  | 
+BL-S0330,Basin-lowfreq support,336,support.csv,composition | detail/sample_composition.csv | environment | raw | final | actual_basin | SP |  | 
+BL-S0331,Basin-lowfreq support,337,support.csv,composition | detail/sample_composition.csv | environment | raw | final | actual_basin | WP |  | 
+BL-S0332,Basin-lowfreq support,338,support.csv,composition | detail/sample_composition.csv | environment | raw | final | month | 1 |  | 
+BL-S0333,Basin-lowfreq support,339,support.csv,composition | detail/sample_composition.csv | environment | raw | final | month | 2 |  | 
+BL-S0334,Basin-lowfreq support,340,support.csv,composition | detail/sample_composition.csv | environment | raw | final | month | 3 |  | 
+BL-S0335,Basin-lowfreq support,341,support.csv,composition | detail/sample_composition.csv | environment | raw | final | month | 4 |  | 
+BL-S0336,Basin-lowfreq support,342,support.csv,composition | detail/sample_composition.csv | environment | raw | final | month | 5 |  | 
+BL-S0337,Basin-lowfreq support,343,support.csv,composition | detail/sample_composition.csv | environment | raw | final | month | 6 |  | 
+BL-S0338,Basin-lowfreq support,344,support.csv,composition | detail/sample_composition.csv | environment | raw | final | month | 7 |  | 
+BL-S0339,Basin-lowfreq support,345,support.csv,composition | detail/sample_composition.csv | environment | raw | final | month | 8 |  | 
+BL-S0340,Basin-lowfreq support,346,support.csv,composition | detail/sample_composition.csv | environment | raw | final | month | 9 |  | 
+BL-S0341,Basin-lowfreq support,347,support.csv,composition | detail/sample_composition.csv | environment | raw | final | month | 10 |  | 
+BL-S0342,Basin-lowfreq support,348,support.csv,composition | detail/sample_composition.csv | environment | raw | final | month | 11 |  | 
+BL-S0343,Basin-lowfreq support,349,support.csv,composition | detail/sample_composition.csv | environment | raw | final | month | 12 |  | 
+BL-S0344,Basin-lowfreq support,350,support.csv,composition | detail/sample_composition.csv | environment | raw | final | hemisphere | N |  | 
+BL-S0345,Basin-lowfreq support,351,support.csv,composition | detail/sample_composition.csv | environment | raw | final | hemisphere | S |  | 
+BL-S0346,Basin-lowfreq support,352,support.csv,composition | detail/sample_composition.csv | environment_common | common | temporary | all | all |  | 
+BL-S0347,Basin-lowfreq support,353,support.csv,composition | detail/sample_composition.csv | environment_common | common | temporary | genesis_basin | EP |  | 
+BL-S0348,Basin-lowfreq support,354,support.csv,composition | detail/sample_composition.csv | environment_common | common | temporary | genesis_basin | NA |  | 
+BL-S0349,Basin-lowfreq support,355,support.csv,composition | detail/sample_composition.csv | environment_common | common | temporary | genesis_basin | SI |  | 
+BL-S0350,Basin-lowfreq support,356,support.csv,composition | detail/sample_composition.csv | environment_common | common | temporary | genesis_basin | WP |  | 
+BL-S0351,Basin-lowfreq support,357,support.csv,composition | detail/sample_composition.csv | environment_common | common | temporary | actual_basin | EP |  | 
+BL-S0352,Basin-lowfreq support,358,support.csv,composition | detail/sample_composition.csv | environment_common | common | temporary | actual_basin | NA |  | 
+BL-S0353,Basin-lowfreq support,359,support.csv,composition | detail/sample_composition.csv | environment_common | common | temporary | actual_basin | SI |  | 
+BL-S0354,Basin-lowfreq support,360,support.csv,composition | detail/sample_composition.csv | environment_common | common | temporary | actual_basin | WP |  | 
+BL-S0355,Basin-lowfreq support,361,support.csv,composition | detail/sample_composition.csv | environment_common | common | temporary | month | 1 |  | 
+BL-S0356,Basin-lowfreq support,362,support.csv,composition | detail/sample_composition.csv | environment_common | common | temporary | month | 2 |  | 
+BL-S0357,Basin-lowfreq support,363,support.csv,composition | detail/sample_composition.csv | environment_common | common | temporary | month | 3 |  | 
+BL-S0358,Basin-lowfreq support,364,support.csv,composition | detail/sample_composition.csv | environment_common | common | temporary | month | 4 |  | 
+BL-S0359,Basin-lowfreq support,365,support.csv,composition | detail/sample_composition.csv | environment_common | common | temporary | month | 5 |  | 
+BL-S0360,Basin-lowfreq support,366,support.csv,composition | detail/sample_composition.csv | environment_common | common | temporary | month | 6 |  | 
+BL-S0361,Basin-lowfreq support,367,support.csv,composition | detail/sample_composition.csv | environment_common | common | temporary | month | 7 |  | 
+BL-S0362,Basin-lowfreq support,368,support.csv,composition | detail/sample_composition.csv | environment_common | common | temporary | month | 8 |  | 
+BL-S0363,Basin-lowfreq support,369,support.csv,composition | detail/sample_composition.csv | environment_common | common | temporary | month | 9 |  | 
+BL-S0364,Basin-lowfreq support,370,support.csv,composition | detail/sample_composition.csv | environment_common | common | temporary | month | 10 |  | 
+BL-S0365,Basin-lowfreq support,371,support.csv,composition | detail/sample_composition.csv | environment_common | common | temporary | month | 11 |  | 
+BL-S0366,Basin-lowfreq support,372,support.csv,composition | detail/sample_composition.csv | environment_common | common | temporary | month | 12 |  | 
+BL-S0367,Basin-lowfreq support,373,support.csv,composition | detail/sample_composition.csv | environment_common | common | temporary | hemisphere | N |  | 
+BL-S0368,Basin-lowfreq support,374,support.csv,composition | detail/sample_composition.csv | environment_common | common | temporary | hemisphere | S |  | 
+BL-S0369,Basin-lowfreq support,375,support.csv,composition | detail/sample_composition.csv | environment_common | common | final | all | all |  | 
+BL-S0370,Basin-lowfreq support,376,support.csv,composition | detail/sample_composition.csv | environment_common | common | final | genesis_basin | EP |  | 
+BL-S0371,Basin-lowfreq support,377,support.csv,composition | detail/sample_composition.csv | environment_common | common | final | genesis_basin | NA |  | 
+BL-S0372,Basin-lowfreq support,378,support.csv,composition | detail/sample_composition.csv | environment_common | common | final | genesis_basin | SI |  | 
+BL-S0373,Basin-lowfreq support,379,support.csv,composition | detail/sample_composition.csv | environment_common | common | final | genesis_basin | WP |  | 
+BL-S0374,Basin-lowfreq support,380,support.csv,composition | detail/sample_composition.csv | environment_common | common | final | actual_basin | EP |  | 
+BL-S0375,Basin-lowfreq support,381,support.csv,composition | detail/sample_composition.csv | environment_common | common | final | actual_basin | NA |  | 
+BL-S0376,Basin-lowfreq support,382,support.csv,composition | detail/sample_composition.csv | environment_common | common | final | actual_basin | NI |  | 
+BL-S0377,Basin-lowfreq support,383,support.csv,composition | detail/sample_composition.csv | environment_common | common | final | actual_basin | SI |  | 
+BL-S0378,Basin-lowfreq support,384,support.csv,composition | detail/sample_composition.csv | environment_common | common | final | actual_basin | WP |  | 
+BL-S0379,Basin-lowfreq support,385,support.csv,composition | detail/sample_composition.csv | environment_common | common | final | month | 1 |  | 
+BL-S0380,Basin-lowfreq support,386,support.csv,composition | detail/sample_composition.csv | environment_common | common | final | month | 2 |  | 
+BL-S0381,Basin-lowfreq support,387,support.csv,composition | detail/sample_composition.csv | environment_common | common | final | month | 3 |  | 
+BL-S0382,Basin-lowfreq support,388,support.csv,composition | detail/sample_composition.csv | environment_common | common | final | month | 4 |  | 
+BL-S0383,Basin-lowfreq support,389,support.csv,composition | detail/sample_composition.csv | environment_common | common | final | month | 5 |  | 
+BL-S0384,Basin-lowfreq support,390,support.csv,composition | detail/sample_composition.csv | environment_common | common | final | month | 6 |  | 
+BL-S0385,Basin-lowfreq support,391,support.csv,composition | detail/sample_composition.csv | environment_common | common | final | month | 7 |  | 
+BL-S0386,Basin-lowfreq support,392,support.csv,composition | detail/sample_composition.csv | environment_common | common | final | month | 8 |  | 
+BL-S0387,Basin-lowfreq support,393,support.csv,composition | detail/sample_composition.csv | environment_common | common | final | month | 9 |  | 
+BL-S0388,Basin-lowfreq support,394,support.csv,composition | detail/sample_composition.csv | environment_common | common | final | month | 10 |  | 
+BL-S0389,Basin-lowfreq support,395,support.csv,composition | detail/sample_composition.csv | environment_common | common | final | month | 11 |  | 
+BL-S0390,Basin-lowfreq support,396,support.csv,composition | detail/sample_composition.csv | environment_common | common | final | month | 12 |  | 
+BL-S0391,Basin-lowfreq support,397,support.csv,composition | detail/sample_composition.csv | environment_common | common | final | hemisphere | N |  | 
+BL-S0392,Basin-lowfreq support,398,support.csv,composition | detail/sample_composition.csv | environment_common | common | final | hemisphere | S |  | 
+BL-S0393,Basin-lowfreq support,399,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | temporary | all | all |  | 
+BL-S0394,Basin-lowfreq support,400,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | temporary | genesis_basin | EP |  | 
+BL-S0395,Basin-lowfreq support,401,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | temporary | genesis_basin | NA |  | 
+BL-S0396,Basin-lowfreq support,402,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | temporary | genesis_basin | SI |  | 
+BL-S0397,Basin-lowfreq support,403,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | temporary | genesis_basin | WP |  | 
+BL-S0398,Basin-lowfreq support,404,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | temporary | actual_basin | EP |  | 
+BL-S0399,Basin-lowfreq support,405,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | temporary | actual_basin | NA |  | 
+BL-S0400,Basin-lowfreq support,406,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | temporary | actual_basin | SI |  | 
+BL-S0401,Basin-lowfreq support,407,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | temporary | actual_basin | WP |  | 
+BL-S0402,Basin-lowfreq support,408,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | temporary | month | 1 |  | 
+BL-S0403,Basin-lowfreq support,409,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | temporary | month | 2 |  | 
+BL-S0404,Basin-lowfreq support,410,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | temporary | month | 3 |  | 
+BL-S0405,Basin-lowfreq support,411,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | temporary | month | 4 |  | 
+BL-S0406,Basin-lowfreq support,412,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | temporary | month | 5 |  | 
+BL-S0407,Basin-lowfreq support,413,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | temporary | month | 6 |  | 
+BL-S0408,Basin-lowfreq support,414,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | temporary | month | 7 |  | 
+BL-S0409,Basin-lowfreq support,415,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | temporary | month | 8 |  | 
+BL-S0410,Basin-lowfreq support,416,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | temporary | month | 9 |  | 
+BL-S0411,Basin-lowfreq support,417,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | temporary | month | 10 |  | 
+BL-S0412,Basin-lowfreq support,418,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | temporary | month | 11 |  | 
+BL-S0413,Basin-lowfreq support,419,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | temporary | month | 12 |  | 
+BL-S0414,Basin-lowfreq support,420,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | temporary | hemisphere | N |  | 
+BL-S0415,Basin-lowfreq support,421,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | temporary | hemisphere | S |  | 
+BL-S0416,Basin-lowfreq support,422,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | final | all | all |  | 
+BL-S0417,Basin-lowfreq support,423,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | final | genesis_basin | EP |  | 
+BL-S0418,Basin-lowfreq support,424,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | final | genesis_basin | NA |  | 
+BL-S0419,Basin-lowfreq support,425,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | final | genesis_basin | SI |  | 
+BL-S0420,Basin-lowfreq support,426,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | final | genesis_basin | WP |  | 
+BL-S0421,Basin-lowfreq support,427,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | final | actual_basin | EP |  | 
+BL-S0422,Basin-lowfreq support,428,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | final | actual_basin | NA |  | 
+BL-S0423,Basin-lowfreq support,429,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | final | actual_basin | NI |  | 
+BL-S0424,Basin-lowfreq support,430,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | final | actual_basin | SI |  | 
+BL-S0425,Basin-lowfreq support,431,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | final | actual_basin | WP |  | 
+BL-S0426,Basin-lowfreq support,432,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | final | month | 1 |  | 
+BL-S0427,Basin-lowfreq support,433,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | final | month | 2 |  | 
+BL-S0428,Basin-lowfreq support,434,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | final | month | 3 |  | 
+BL-S0429,Basin-lowfreq support,435,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | final | month | 4 |  | 
+BL-S0430,Basin-lowfreq support,436,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | final | month | 5 |  | 
+BL-S0431,Basin-lowfreq support,437,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | final | month | 6 |  | 
+BL-S0432,Basin-lowfreq support,438,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | final | month | 7 |  | 
+BL-S0433,Basin-lowfreq support,439,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | final | month | 8 |  | 
+BL-S0434,Basin-lowfreq support,440,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | final | month | 9 |  | 
+BL-S0435,Basin-lowfreq support,441,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | final | month | 10 |  | 
+BL-S0436,Basin-lowfreq support,442,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | final | month | 11 |  | 
+BL-S0437,Basin-lowfreq support,443,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | final | month | 12 |  | 
+BL-S0438,Basin-lowfreq support,444,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | final | hemisphere | N |  | 
+BL-S0439,Basin-lowfreq support,445,support.csv,composition | detail/sample_composition.csv | environment_common | geographical | final | hemisphere | S |  | 
+BL-S0440,Basin-lowfreq support,446,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | temporary | all | all |  | 
+BL-S0441,Basin-lowfreq support,447,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | temporary | genesis_basin | EP |  | 
+BL-S0442,Basin-lowfreq support,448,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | temporary | genesis_basin | NA |  | 
+BL-S0443,Basin-lowfreq support,449,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | temporary | genesis_basin | SI |  | 
+BL-S0444,Basin-lowfreq support,450,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | temporary | genesis_basin | WP |  | 
+BL-S0445,Basin-lowfreq support,451,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | temporary | actual_basin | EP |  | 
+BL-S0446,Basin-lowfreq support,452,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | temporary | actual_basin | NA |  | 
+BL-S0447,Basin-lowfreq support,453,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | temporary | actual_basin | SI |  | 
+BL-S0448,Basin-lowfreq support,454,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | temporary | actual_basin | WP |  | 
+BL-S0449,Basin-lowfreq support,455,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | temporary | month | 1 |  | 
+BL-S0450,Basin-lowfreq support,456,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | temporary | month | 2 |  | 
+BL-S0451,Basin-lowfreq support,457,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | temporary | month | 3 |  | 
+BL-S0452,Basin-lowfreq support,458,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | temporary | month | 4 |  | 
+BL-S0453,Basin-lowfreq support,459,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | temporary | month | 5 |  | 
+BL-S0454,Basin-lowfreq support,460,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | temporary | month | 6 |  | 
+BL-S0455,Basin-lowfreq support,461,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | temporary | month | 7 |  | 
+BL-S0456,Basin-lowfreq support,462,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | temporary | month | 8 |  | 
+BL-S0457,Basin-lowfreq support,463,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | temporary | month | 9 |  | 
+BL-S0458,Basin-lowfreq support,464,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | temporary | month | 10 |  | 
+BL-S0459,Basin-lowfreq support,465,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | temporary | month | 11 |  | 
+BL-S0460,Basin-lowfreq support,466,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | temporary | month | 12 |  | 
+BL-S0461,Basin-lowfreq support,467,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | temporary | hemisphere | N |  | 
+BL-S0462,Basin-lowfreq support,468,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | temporary | hemisphere | S |  | 
+BL-S0463,Basin-lowfreq support,469,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | final | all | all |  | 
+BL-S0464,Basin-lowfreq support,470,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | final | genesis_basin | EP |  | 
+BL-S0465,Basin-lowfreq support,471,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | final | genesis_basin | NA |  | 
+BL-S0466,Basin-lowfreq support,472,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | final | genesis_basin | SI |  | 
+BL-S0467,Basin-lowfreq support,473,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | final | genesis_basin | WP |  | 
+BL-S0468,Basin-lowfreq support,474,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | final | actual_basin | EP |  | 
+BL-S0469,Basin-lowfreq support,475,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | final | actual_basin | NA |  | 
+BL-S0470,Basin-lowfreq support,476,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | final | actual_basin | NI |  | 
+BL-S0471,Basin-lowfreq support,477,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | final | actual_basin | SI |  | 
+BL-S0472,Basin-lowfreq support,478,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | final | actual_basin | WP |  | 
+BL-S0473,Basin-lowfreq support,479,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | final | month | 1 |  | 
+BL-S0474,Basin-lowfreq support,480,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | final | month | 2 |  | 
+BL-S0475,Basin-lowfreq support,481,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | final | month | 3 |  | 
+BL-S0476,Basin-lowfreq support,482,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | final | month | 4 |  | 
+BL-S0477,Basin-lowfreq support,483,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | final | month | 5 |  | 
+BL-S0478,Basin-lowfreq support,484,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | final | month | 6 |  | 
+BL-S0479,Basin-lowfreq support,485,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | final | month | 7 |  | 
+BL-S0480,Basin-lowfreq support,486,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | final | month | 8 |  | 
+BL-S0481,Basin-lowfreq support,487,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | final | month | 9 |  | 
+BL-S0482,Basin-lowfreq support,488,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | final | month | 10 |  | 
+BL-S0483,Basin-lowfreq support,489,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | final | month | 11 |  | 
+BL-S0484,Basin-lowfreq support,490,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | final | month | 12 |  | 
+BL-S0485,Basin-lowfreq support,491,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | final | hemisphere | N |  | 
+BL-S0486,Basin-lowfreq support,492,support.csv,composition | detail/sample_composition.csv | environment_common | geographical_state | final | hemisphere | S |  | 
+BL-S0487,Basin-lowfreq support,493,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | temporary | all | all |  | 
+BL-S0488,Basin-lowfreq support,494,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | temporary | genesis_basin | EP |  | 
+BL-S0489,Basin-lowfreq support,495,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | temporary | genesis_basin | NA |  | 
+BL-S0490,Basin-lowfreq support,496,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | temporary | genesis_basin | NI |  | 
+BL-S0491,Basin-lowfreq support,497,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | temporary | genesis_basin | SI |  | 
+BL-S0492,Basin-lowfreq support,498,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | temporary | genesis_basin | SP |  | 
+BL-S0493,Basin-lowfreq support,499,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | temporary | genesis_basin | WP |  | 
+BL-S0494,Basin-lowfreq support,500,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | temporary | actual_basin | EP |  | 
+BL-S0495,Basin-lowfreq support,501,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | temporary | actual_basin | NA |  | 
+BL-S0496,Basin-lowfreq support,502,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | temporary | actual_basin | NI |  | 
+BL-S0497,Basin-lowfreq support,503,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | temporary | actual_basin | SI |  | 
+BL-S0498,Basin-lowfreq support,504,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | temporary | actual_basin | SP |  | 
+BL-S0499,Basin-lowfreq support,505,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | temporary | actual_basin | WP |  | 
+BL-S0500,Basin-lowfreq support,506,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | temporary | month | 1 |  | 
+BL-S0501,Basin-lowfreq support,507,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | temporary | month | 2 |  | 
+BL-S0502,Basin-lowfreq support,508,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | temporary | month | 3 |  | 
+BL-S0503,Basin-lowfreq support,509,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | temporary | month | 4 |  | 
+BL-S0504,Basin-lowfreq support,510,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | temporary | month | 7 |  | 
+BL-S0505,Basin-lowfreq support,511,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | temporary | month | 8 |  | 
+BL-S0506,Basin-lowfreq support,512,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | temporary | month | 9 |  | 
+BL-S0507,Basin-lowfreq support,513,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | temporary | month | 10 |  | 
+BL-S0508,Basin-lowfreq support,514,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | temporary | month | 11 |  | 
+BL-S0509,Basin-lowfreq support,515,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | temporary | month | 12 |  | 
+BL-S0510,Basin-lowfreq support,516,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | temporary | hemisphere | N |  | 
+BL-S0511,Basin-lowfreq support,517,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | temporary | hemisphere | S |  | 
+BL-S0512,Basin-lowfreq support,518,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | final | all | all |  | 
+BL-S0513,Basin-lowfreq support,519,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | final | genesis_basin | EP |  | 
+BL-S0514,Basin-lowfreq support,520,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | final | genesis_basin | NA |  | 
+BL-S0515,Basin-lowfreq support,521,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | final | genesis_basin | NI |  | 
+BL-S0516,Basin-lowfreq support,522,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | final | genesis_basin | SI |  | 
+BL-S0517,Basin-lowfreq support,523,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | final | genesis_basin | SP |  | 
+BL-S0518,Basin-lowfreq support,524,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | final | genesis_basin | WP |  | 
+BL-S0519,Basin-lowfreq support,525,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | final | actual_basin | EP |  | 
+BL-S0520,Basin-lowfreq support,526,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | final | actual_basin | NA |  | 
+BL-S0521,Basin-lowfreq support,527,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | final | actual_basin | NI |  | 
+BL-S0522,Basin-lowfreq support,528,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | final | actual_basin | SI |  | 
+BL-S0523,Basin-lowfreq support,529,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | final | actual_basin | SP |  | 
+BL-S0524,Basin-lowfreq support,530,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | final | actual_basin | WP |  | 
+BL-S0525,Basin-lowfreq support,531,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | final | month | 1 |  | 
+BL-S0526,Basin-lowfreq support,532,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | final | month | 2 |  | 
+BL-S0527,Basin-lowfreq support,533,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | final | month | 3 |  | 
+BL-S0528,Basin-lowfreq support,534,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | final | month | 4 |  | 
+BL-S0529,Basin-lowfreq support,535,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | final | month | 7 |  | 
+BL-S0530,Basin-lowfreq support,536,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | final | month | 8 |  | 
+BL-S0531,Basin-lowfreq support,537,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | final | month | 9 |  | 
+BL-S0532,Basin-lowfreq support,538,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | final | month | 10 |  | 
+BL-S0533,Basin-lowfreq support,539,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | final | month | 11 |  | 
+BL-S0534,Basin-lowfreq support,540,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | final | month | 12 |  | 
+BL-S0535,Basin-lowfreq support,541,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | final | hemisphere | N |  | 
+BL-S0536,Basin-lowfreq support,542,support.csv,composition | detail/sample_composition.csv | PI_pre | raw | final | hemisphere | S |  | 
+BL-S0537,Basin-lowfreq support,543,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | temporary | all | all |  | 
+BL-S0538,Basin-lowfreq support,544,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | temporary | genesis_basin | EP |  | 
+BL-S0539,Basin-lowfreq support,545,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | temporary | genesis_basin | NA |  | 
+BL-S0540,Basin-lowfreq support,546,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | temporary | genesis_basin | SI |  | 
+BL-S0541,Basin-lowfreq support,547,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | temporary | genesis_basin | WP |  | 
+BL-S0542,Basin-lowfreq support,548,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | temporary | actual_basin | EP |  | 
+BL-S0543,Basin-lowfreq support,549,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | temporary | actual_basin | NA |  | 
+BL-S0544,Basin-lowfreq support,550,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | temporary | actual_basin | SI |  | 
+BL-S0545,Basin-lowfreq support,551,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | temporary | actual_basin | WP |  | 
+BL-S0546,Basin-lowfreq support,552,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | temporary | month | 1 |  | 
+BL-S0547,Basin-lowfreq support,553,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | temporary | month | 2 |  | 
+BL-S0548,Basin-lowfreq support,554,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | temporary | month | 3 |  | 
+BL-S0549,Basin-lowfreq support,555,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | temporary | month | 4 |  | 
+BL-S0550,Basin-lowfreq support,556,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | temporary | month | 7 |  | 
+BL-S0551,Basin-lowfreq support,557,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | temporary | month | 8 |  | 
+BL-S0552,Basin-lowfreq support,558,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | temporary | month | 9 |  | 
+BL-S0553,Basin-lowfreq support,559,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | temporary | month | 10 |  | 
+BL-S0554,Basin-lowfreq support,560,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | temporary | month | 11 |  | 
+BL-S0555,Basin-lowfreq support,561,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | temporary | month | 12 |  | 
+BL-S0556,Basin-lowfreq support,562,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | temporary | hemisphere | N |  | 
+BL-S0557,Basin-lowfreq support,563,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | temporary | hemisphere | S |  | 
+BL-S0558,Basin-lowfreq support,564,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | final | all | all |  | 
+BL-S0559,Basin-lowfreq support,565,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | final | genesis_basin | EP |  | 
+BL-S0560,Basin-lowfreq support,566,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | final | genesis_basin | NA |  | 
+BL-S0561,Basin-lowfreq support,567,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | final | genesis_basin | SI |  | 
+BL-S0562,Basin-lowfreq support,568,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | final | genesis_basin | WP |  | 
+BL-S0563,Basin-lowfreq support,569,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | final | actual_basin | EP |  | 
+BL-S0564,Basin-lowfreq support,570,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | final | actual_basin | NA |  | 
+BL-S0565,Basin-lowfreq support,571,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | final | actual_basin | SI |  | 
+BL-S0566,Basin-lowfreq support,572,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | final | actual_basin | WP |  | 
+BL-S0567,Basin-lowfreq support,573,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | final | month | 1 |  | 
+BL-S0568,Basin-lowfreq support,574,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | final | month | 2 |  | 
+BL-S0569,Basin-lowfreq support,575,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | final | month | 3 |  | 
+BL-S0570,Basin-lowfreq support,576,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | final | month | 4 |  | 
+BL-S0571,Basin-lowfreq support,577,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | final | month | 7 |  | 
+BL-S0572,Basin-lowfreq support,578,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | final | month | 8 |  | 
+BL-S0573,Basin-lowfreq support,579,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | final | month | 9 |  | 
+BL-S0574,Basin-lowfreq support,580,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | final | month | 10 |  | 
+BL-S0575,Basin-lowfreq support,581,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | final | month | 11 |  | 
+BL-S0576,Basin-lowfreq support,582,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | final | month | 12 |  | 
+BL-S0577,Basin-lowfreq support,583,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | final | hemisphere | N |  | 
+BL-S0578,Basin-lowfreq support,584,support.csv,composition | detail/sample_composition.csv | PI_pre_common | common | final | hemisphere | S |  | 
+BL-S0579,Basin-lowfreq support,585,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | temporary | all | all |  | 
+BL-S0580,Basin-lowfreq support,586,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | temporary | genesis_basin | EP |  | 
+BL-S0581,Basin-lowfreq support,587,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | temporary | genesis_basin | NA |  | 
+BL-S0582,Basin-lowfreq support,588,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | temporary | genesis_basin | SI |  | 
+BL-S0583,Basin-lowfreq support,589,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | temporary | genesis_basin | WP |  | 
+BL-S0584,Basin-lowfreq support,590,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | temporary | actual_basin | EP |  | 
+BL-S0585,Basin-lowfreq support,591,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | temporary | actual_basin | NA |  | 
+BL-S0586,Basin-lowfreq support,592,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | temporary | actual_basin | SI |  | 
+BL-S0587,Basin-lowfreq support,593,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | temporary | actual_basin | WP |  | 
+BL-S0588,Basin-lowfreq support,594,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | temporary | month | 1 |  | 
+BL-S0589,Basin-lowfreq support,595,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | temporary | month | 2 |  | 
+BL-S0590,Basin-lowfreq support,596,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | temporary | month | 3 |  | 
+BL-S0591,Basin-lowfreq support,597,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | temporary | month | 4 |  | 
+BL-S0592,Basin-lowfreq support,598,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | temporary | month | 7 |  | 
+BL-S0593,Basin-lowfreq support,599,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | temporary | month | 8 |  | 
+BL-S0594,Basin-lowfreq support,600,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | temporary | month | 9 |  | 
+BL-S0595,Basin-lowfreq support,601,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | temporary | month | 10 |  | 
+BL-S0596,Basin-lowfreq support,602,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | temporary | month | 11 |  | 
+BL-S0597,Basin-lowfreq support,603,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | temporary | month | 12 |  | 
+BL-S0598,Basin-lowfreq support,604,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | temporary | hemisphere | N |  | 
+BL-S0599,Basin-lowfreq support,605,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | temporary | hemisphere | S |  | 
+BL-S0600,Basin-lowfreq support,606,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | final | all | all |  | 
+BL-S0601,Basin-lowfreq support,607,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | final | genesis_basin | EP |  | 
+BL-S0602,Basin-lowfreq support,608,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | final | genesis_basin | NA |  | 
+BL-S0603,Basin-lowfreq support,609,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | final | genesis_basin | SI |  | 
+BL-S0604,Basin-lowfreq support,610,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | final | genesis_basin | WP |  | 
+BL-S0605,Basin-lowfreq support,611,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | final | actual_basin | EP |  | 
+BL-S0606,Basin-lowfreq support,612,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | final | actual_basin | NA |  | 
+BL-S0607,Basin-lowfreq support,613,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | final | actual_basin | SI |  | 
+BL-S0608,Basin-lowfreq support,614,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | final | actual_basin | WP |  | 
+BL-S0609,Basin-lowfreq support,615,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | final | month | 1 |  | 
+BL-S0610,Basin-lowfreq support,616,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | final | month | 2 |  | 
+BL-S0611,Basin-lowfreq support,617,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | final | month | 3 |  | 
+BL-S0612,Basin-lowfreq support,618,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | final | month | 4 |  | 
+BL-S0613,Basin-lowfreq support,619,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | final | month | 7 |  | 
+BL-S0614,Basin-lowfreq support,620,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | final | month | 8 |  | 
+BL-S0615,Basin-lowfreq support,621,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | final | month | 9 |  | 
+BL-S0616,Basin-lowfreq support,622,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | final | month | 10 |  | 
+BL-S0617,Basin-lowfreq support,623,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | final | month | 11 |  | 
+BL-S0618,Basin-lowfreq support,624,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | final | month | 12 |  | 
+BL-S0619,Basin-lowfreq support,625,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | final | hemisphere | N |  | 
+BL-S0620,Basin-lowfreq support,626,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical | final | hemisphere | S |  | 
+BL-S0621,Basin-lowfreq support,627,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | temporary | all | all |  | 
+BL-S0622,Basin-lowfreq support,628,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | temporary | genesis_basin | EP |  | 
+BL-S0623,Basin-lowfreq support,629,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | temporary | genesis_basin | NA |  | 
+BL-S0624,Basin-lowfreq support,630,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | temporary | genesis_basin | SI |  | 
+BL-S0625,Basin-lowfreq support,631,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | temporary | genesis_basin | WP |  | 
+BL-S0626,Basin-lowfreq support,632,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | temporary | actual_basin | EP |  | 
+BL-S0627,Basin-lowfreq support,633,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | temporary | actual_basin | NA |  | 
+BL-S0628,Basin-lowfreq support,634,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | temporary | actual_basin | SI |  | 
+BL-S0629,Basin-lowfreq support,635,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | temporary | actual_basin | WP |  | 
+BL-S0630,Basin-lowfreq support,636,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | temporary | month | 1 |  | 
+BL-S0631,Basin-lowfreq support,637,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | temporary | month | 2 |  | 
+BL-S0632,Basin-lowfreq support,638,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | temporary | month | 3 |  | 
+BL-S0633,Basin-lowfreq support,639,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | temporary | month | 4 |  | 
+BL-S0634,Basin-lowfreq support,640,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | temporary | month | 7 |  | 
+BL-S0635,Basin-lowfreq support,641,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | temporary | month | 8 |  | 
+BL-S0636,Basin-lowfreq support,642,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | temporary | month | 9 |  | 
+BL-S0637,Basin-lowfreq support,643,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | temporary | month | 10 |  | 
+BL-S0638,Basin-lowfreq support,644,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | temporary | month | 11 |  | 
+BL-S0639,Basin-lowfreq support,645,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | temporary | month | 12 |  | 
+BL-S0640,Basin-lowfreq support,646,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | temporary | hemisphere | N |  | 
+BL-S0641,Basin-lowfreq support,647,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | temporary | hemisphere | S |  | 
+BL-S0642,Basin-lowfreq support,648,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | final | all | all |  | 
+BL-S0643,Basin-lowfreq support,649,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | final | genesis_basin | EP |  | 
+BL-S0644,Basin-lowfreq support,650,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | final | genesis_basin | NA |  | 
+BL-S0645,Basin-lowfreq support,651,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | final | genesis_basin | SI |  | 
+BL-S0646,Basin-lowfreq support,652,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | final | genesis_basin | WP |  | 
+BL-S0647,Basin-lowfreq support,653,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | final | actual_basin | EP |  | 
+BL-S0648,Basin-lowfreq support,654,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | final | actual_basin | NA |  | 
+BL-S0649,Basin-lowfreq support,655,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | final | actual_basin | SI |  | 
+BL-S0650,Basin-lowfreq support,656,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | final | actual_basin | WP |  | 
+BL-S0651,Basin-lowfreq support,657,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | final | month | 1 |  | 
+BL-S0652,Basin-lowfreq support,658,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | final | month | 2 |  | 
+BL-S0653,Basin-lowfreq support,659,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | final | month | 3 |  | 
+BL-S0654,Basin-lowfreq support,660,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | final | month | 4 |  | 
+BL-S0655,Basin-lowfreq support,661,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | final | month | 7 |  | 
+BL-S0656,Basin-lowfreq support,662,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | final | month | 8 |  | 
+BL-S0657,Basin-lowfreq support,663,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | final | month | 9 |  | 
+BL-S0658,Basin-lowfreq support,664,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | final | month | 10 |  | 
+BL-S0659,Basin-lowfreq support,665,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | final | month | 11 |  | 
+BL-S0660,Basin-lowfreq support,666,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | final | month | 12 |  | 
+BL-S0661,Basin-lowfreq support,667,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | final | hemisphere | N |  | 
+BL-S0662,Basin-lowfreq support,668,support.csv,composition | detail/sample_composition.csv | PI_pre_common | geographical_state | final | hemisphere | S |  | 
+BL-S0663,Basin-lowfreq support,669,support.csv,composition | detail/sample_composition.csv | water | raw | temporary | all | all |  | 
+BL-S0664,Basin-lowfreq support,670,support.csv,composition | detail/sample_composition.csv | water | raw | temporary | genesis_basin | EP |  | 
+BL-S0665,Basin-lowfreq support,671,support.csv,composition | detail/sample_composition.csv | water | raw | temporary | genesis_basin | NA |  | 
+BL-S0666,Basin-lowfreq support,672,support.csv,composition | detail/sample_composition.csv | water | raw | temporary | genesis_basin | NI |  | 
+BL-S0667,Basin-lowfreq support,673,support.csv,composition | detail/sample_composition.csv | water | raw | temporary | genesis_basin | SI |  | 
+BL-S0668,Basin-lowfreq support,674,support.csv,composition | detail/sample_composition.csv | water | raw | temporary | genesis_basin | SP |  | 
+BL-S0669,Basin-lowfreq support,675,support.csv,composition | detail/sample_composition.csv | water | raw | temporary | genesis_basin | WP |  | 
+BL-S0670,Basin-lowfreq support,676,support.csv,composition | detail/sample_composition.csv | water | raw | temporary | actual_basin | EP |  | 
+BL-S0671,Basin-lowfreq support,677,support.csv,composition | detail/sample_composition.csv | water | raw | temporary | actual_basin | NA |  | 
+BL-S0672,Basin-lowfreq support,678,support.csv,composition | detail/sample_composition.csv | water | raw | temporary | actual_basin | NI |  | 
+BL-S0673,Basin-lowfreq support,679,support.csv,composition | detail/sample_composition.csv | water | raw | temporary | actual_basin | SI |  | 
+BL-S0674,Basin-lowfreq support,680,support.csv,composition | detail/sample_composition.csv | water | raw | temporary | actual_basin | SP |  | 
+BL-S0675,Basin-lowfreq support,681,support.csv,composition | detail/sample_composition.csv | water | raw | temporary | actual_basin | WP |  | 
+BL-S0676,Basin-lowfreq support,682,support.csv,composition | detail/sample_composition.csv | water | raw | temporary | month | 1 |  | 
+BL-S0677,Basin-lowfreq support,683,support.csv,composition | detail/sample_composition.csv | water | raw | temporary | month | 2 |  | 
+BL-S0678,Basin-lowfreq support,684,support.csv,composition | detail/sample_composition.csv | water | raw | temporary | month | 3 |  | 
+BL-S0679,Basin-lowfreq support,685,support.csv,composition | detail/sample_composition.csv | water | raw | temporary | month | 4 |  | 
+BL-S0680,Basin-lowfreq support,686,support.csv,composition | detail/sample_composition.csv | water | raw | temporary | month | 7 |  | 
+BL-S0681,Basin-lowfreq support,687,support.csv,composition | detail/sample_composition.csv | water | raw | temporary | month | 8 |  | 
+BL-S0682,Basin-lowfreq support,688,support.csv,composition | detail/sample_composition.csv | water | raw | temporary | month | 9 |  | 
+BL-S0683,Basin-lowfreq support,689,support.csv,composition | detail/sample_composition.csv | water | raw | temporary | month | 10 |  | 
+BL-S0684,Basin-lowfreq support,690,support.csv,composition | detail/sample_composition.csv | water | raw | temporary | month | 11 |  | 
+BL-S0685,Basin-lowfreq support,691,support.csv,composition | detail/sample_composition.csv | water | raw | temporary | month | 12 |  | 
+BL-S0686,Basin-lowfreq support,692,support.csv,composition | detail/sample_composition.csv | water | raw | temporary | hemisphere | N |  | 
+BL-S0687,Basin-lowfreq support,693,support.csv,composition | detail/sample_composition.csv | water | raw | temporary | hemisphere | S |  | 
+BL-S0688,Basin-lowfreq support,694,support.csv,composition | detail/sample_composition.csv | water | raw | final | all | all |  | 
+BL-S0689,Basin-lowfreq support,695,support.csv,composition | detail/sample_composition.csv | water | raw | final | genesis_basin | EP |  | 
+BL-S0690,Basin-lowfreq support,696,support.csv,composition | detail/sample_composition.csv | water | raw | final | genesis_basin | NA |  | 
+BL-S0691,Basin-lowfreq support,697,support.csv,composition | detail/sample_composition.csv | water | raw | final | genesis_basin | NI |  | 
+BL-S0692,Basin-lowfreq support,698,support.csv,composition | detail/sample_composition.csv | water | raw | final | genesis_basin | SI |  | 
+BL-S0693,Basin-lowfreq support,699,support.csv,composition | detail/sample_composition.csv | water | raw | final | genesis_basin | SP |  | 
+BL-S0694,Basin-lowfreq support,700,support.csv,composition | detail/sample_composition.csv | water | raw | final | genesis_basin | WP |  | 
+BL-S0695,Basin-lowfreq support,701,support.csv,composition | detail/sample_composition.csv | water | raw | final | actual_basin | EP |  | 
+BL-S0696,Basin-lowfreq support,702,support.csv,composition | detail/sample_composition.csv | water | raw | final | actual_basin | NA |  | 
+BL-S0697,Basin-lowfreq support,703,support.csv,composition | detail/sample_composition.csv | water | raw | final | actual_basin | NI |  | 
+BL-S0698,Basin-lowfreq support,704,support.csv,composition | detail/sample_composition.csv | water | raw | final | actual_basin | SI |  | 
+BL-S0699,Basin-lowfreq support,705,support.csv,composition | detail/sample_composition.csv | water | raw | final | actual_basin | SP |  | 
+BL-S0700,Basin-lowfreq support,706,support.csv,composition | detail/sample_composition.csv | water | raw | final | actual_basin | WP |  | 
+BL-S0701,Basin-lowfreq support,707,support.csv,composition | detail/sample_composition.csv | water | raw | final | month | 1 |  | 
+BL-S0702,Basin-lowfreq support,708,support.csv,composition | detail/sample_composition.csv | water | raw | final | month | 2 |  | 
+BL-S0703,Basin-lowfreq support,709,support.csv,composition | detail/sample_composition.csv | water | raw | final | month | 3 |  | 
+BL-S0704,Basin-lowfreq support,710,support.csv,composition | detail/sample_composition.csv | water | raw | final | month | 4 |  | 
+BL-S0705,Basin-lowfreq support,711,support.csv,composition | detail/sample_composition.csv | water | raw | final | month | 7 |  | 
+BL-S0706,Basin-lowfreq support,712,support.csv,composition | detail/sample_composition.csv | water | raw | final | month | 8 |  | 
+BL-S0707,Basin-lowfreq support,713,support.csv,composition | detail/sample_composition.csv | water | raw | final | month | 9 |  | 
+BL-S0708,Basin-lowfreq support,714,support.csv,composition | detail/sample_composition.csv | water | raw | final | month | 10 |  | 
+BL-S0709,Basin-lowfreq support,715,support.csv,composition | detail/sample_composition.csv | water | raw | final | month | 11 |  | 
+BL-S0710,Basin-lowfreq support,716,support.csv,composition | detail/sample_composition.csv | water | raw | final | month | 12 |  | 
+BL-S0711,Basin-lowfreq support,717,support.csv,composition | detail/sample_composition.csv | water | raw | final | hemisphere | N |  | 
+BL-S0712,Basin-lowfreq support,718,support.csv,composition | detail/sample_composition.csv | water | raw | final | hemisphere | S |  | 
+BL-S0713,Basin-lowfreq support,719,support.csv,composition | detail/sample_composition.csv | water_common | common | temporary | all | all |  | 
+BL-S0714,Basin-lowfreq support,720,support.csv,composition | detail/sample_composition.csv | water_common | common | temporary | genesis_basin | EP |  | 
+BL-S0715,Basin-lowfreq support,721,support.csv,composition | detail/sample_composition.csv | water_common | common | temporary | genesis_basin | NA |  | 
+BL-S0716,Basin-lowfreq support,722,support.csv,composition | detail/sample_composition.csv | water_common | common | temporary | genesis_basin | SI |  | 
+BL-S0717,Basin-lowfreq support,723,support.csv,composition | detail/sample_composition.csv | water_common | common | temporary | genesis_basin | WP |  | 
+BL-S0718,Basin-lowfreq support,724,support.csv,composition | detail/sample_composition.csv | water_common | common | temporary | actual_basin | EP |  | 
+BL-S0719,Basin-lowfreq support,725,support.csv,composition | detail/sample_composition.csv | water_common | common | temporary | actual_basin | NA |  | 
+BL-S0720,Basin-lowfreq support,726,support.csv,composition | detail/sample_composition.csv | water_common | common | temporary | actual_basin | SI |  | 
+BL-S0721,Basin-lowfreq support,727,support.csv,composition | detail/sample_composition.csv | water_common | common | temporary | actual_basin | WP |  | 
+BL-S0722,Basin-lowfreq support,728,support.csv,composition | detail/sample_composition.csv | water_common | common | temporary | month | 1 |  | 
+BL-S0723,Basin-lowfreq support,729,support.csv,composition | detail/sample_composition.csv | water_common | common | temporary | month | 2 |  | 
+BL-S0724,Basin-lowfreq support,730,support.csv,composition | detail/sample_composition.csv | water_common | common | temporary | month | 3 |  | 
+BL-S0725,Basin-lowfreq support,731,support.csv,composition | detail/sample_composition.csv | water_common | common | temporary | month | 4 |  | 
+BL-S0726,Basin-lowfreq support,732,support.csv,composition | detail/sample_composition.csv | water_common | common | temporary | month | 7 |  | 
+BL-S0727,Basin-lowfreq support,733,support.csv,composition | detail/sample_composition.csv | water_common | common | temporary | month | 8 |  | 
+BL-S0728,Basin-lowfreq support,734,support.csv,composition | detail/sample_composition.csv | water_common | common | temporary | month | 9 |  | 
+BL-S0729,Basin-lowfreq support,735,support.csv,composition | detail/sample_composition.csv | water_common | common | temporary | month | 10 |  | 
+BL-S0730,Basin-lowfreq support,736,support.csv,composition | detail/sample_composition.csv | water_common | common | temporary | month | 11 |  | 
+BL-S0731,Basin-lowfreq support,737,support.csv,composition | detail/sample_composition.csv | water_common | common | temporary | month | 12 |  | 
+BL-S0732,Basin-lowfreq support,738,support.csv,composition | detail/sample_composition.csv | water_common | common | temporary | hemisphere | N |  | 
+BL-S0733,Basin-lowfreq support,739,support.csv,composition | detail/sample_composition.csv | water_common | common | temporary | hemisphere | S |  | 
+BL-S0734,Basin-lowfreq support,740,support.csv,composition | detail/sample_composition.csv | water_common | common | final | all | all |  | 
+BL-S0735,Basin-lowfreq support,741,support.csv,composition | detail/sample_composition.csv | water_common | common | final | genesis_basin | EP |  | 
+BL-S0736,Basin-lowfreq support,742,support.csv,composition | detail/sample_composition.csv | water_common | common | final | genesis_basin | NA |  | 
+BL-S0737,Basin-lowfreq support,743,support.csv,composition | detail/sample_composition.csv | water_common | common | final | genesis_basin | SI |  | 
+BL-S0738,Basin-lowfreq support,744,support.csv,composition | detail/sample_composition.csv | water_common | common | final | genesis_basin | WP |  | 
+BL-S0739,Basin-lowfreq support,745,support.csv,composition | detail/sample_composition.csv | water_common | common | final | actual_basin | EP |  | 
+BL-S0740,Basin-lowfreq support,746,support.csv,composition | detail/sample_composition.csv | water_common | common | final | actual_basin | NA |  | 
+BL-S0741,Basin-lowfreq support,747,support.csv,composition | detail/sample_composition.csv | water_common | common | final | actual_basin | SI |  | 
+BL-S0742,Basin-lowfreq support,748,support.csv,composition | detail/sample_composition.csv | water_common | common | final | actual_basin | WP |  | 
+BL-S0743,Basin-lowfreq support,749,support.csv,composition | detail/sample_composition.csv | water_common | common | final | month | 1 |  | 
+BL-S0744,Basin-lowfreq support,750,support.csv,composition | detail/sample_composition.csv | water_common | common | final | month | 2 |  | 
+BL-S0745,Basin-lowfreq support,751,support.csv,composition | detail/sample_composition.csv | water_common | common | final | month | 3 |  | 
+BL-S0746,Basin-lowfreq support,752,support.csv,composition | detail/sample_composition.csv | water_common | common | final | month | 4 |  | 
+BL-S0747,Basin-lowfreq support,753,support.csv,composition | detail/sample_composition.csv | water_common | common | final | month | 7 |  | 
+BL-S0748,Basin-lowfreq support,754,support.csv,composition | detail/sample_composition.csv | water_common | common | final | month | 8 |  | 
+BL-S0749,Basin-lowfreq support,755,support.csv,composition | detail/sample_composition.csv | water_common | common | final | month | 9 |  | 
+BL-S0750,Basin-lowfreq support,756,support.csv,composition | detail/sample_composition.csv | water_common | common | final | month | 10 |  | 
+BL-S0751,Basin-lowfreq support,757,support.csv,composition | detail/sample_composition.csv | water_common | common | final | month | 11 |  | 
+BL-S0752,Basin-lowfreq support,758,support.csv,composition | detail/sample_composition.csv | water_common | common | final | month | 12 |  | 
+BL-S0753,Basin-lowfreq support,759,support.csv,composition | detail/sample_composition.csv | water_common | common | final | hemisphere | N |  | 
+BL-S0754,Basin-lowfreq support,760,support.csv,composition | detail/sample_composition.csv | water_common | common | final | hemisphere | S |  | 
+BL-S0755,Basin-lowfreq support,761,support.csv,composition | detail/sample_composition.csv | water_common | geographical | temporary | all | all |  | 
+BL-S0756,Basin-lowfreq support,762,support.csv,composition | detail/sample_composition.csv | water_common | geographical | temporary | genesis_basin | EP |  | 
+BL-S0757,Basin-lowfreq support,763,support.csv,composition | detail/sample_composition.csv | water_common | geographical | temporary | genesis_basin | NA |  | 
+BL-S0758,Basin-lowfreq support,764,support.csv,composition | detail/sample_composition.csv | water_common | geographical | temporary | genesis_basin | SI |  | 
+BL-S0759,Basin-lowfreq support,765,support.csv,composition | detail/sample_composition.csv | water_common | geographical | temporary | genesis_basin | WP |  | 
+BL-S0760,Basin-lowfreq support,766,support.csv,composition | detail/sample_composition.csv | water_common | geographical | temporary | actual_basin | EP |  | 
+BL-S0761,Basin-lowfreq support,767,support.csv,composition | detail/sample_composition.csv | water_common | geographical | temporary | actual_basin | NA |  | 
+BL-S0762,Basin-lowfreq support,768,support.csv,composition | detail/sample_composition.csv | water_common | geographical | temporary | actual_basin | SI |  | 
+BL-S0763,Basin-lowfreq support,769,support.csv,composition | detail/sample_composition.csv | water_common | geographical | temporary | actual_basin | WP |  | 
+BL-S0764,Basin-lowfreq support,770,support.csv,composition | detail/sample_composition.csv | water_common | geographical | temporary | month | 1 |  | 
+BL-S0765,Basin-lowfreq support,771,support.csv,composition | detail/sample_composition.csv | water_common | geographical | temporary | month | 2 |  | 
+BL-S0766,Basin-lowfreq support,772,support.csv,composition | detail/sample_composition.csv | water_common | geographical | temporary | month | 3 |  | 
+BL-S0767,Basin-lowfreq support,773,support.csv,composition | detail/sample_composition.csv | water_common | geographical | temporary | month | 4 |  | 
+BL-S0768,Basin-lowfreq support,774,support.csv,composition | detail/sample_composition.csv | water_common | geographical | temporary | month | 7 |  | 
+BL-S0769,Basin-lowfreq support,775,support.csv,composition | detail/sample_composition.csv | water_common | geographical | temporary | month | 8 |  | 
+BL-S0770,Basin-lowfreq support,776,support.csv,composition | detail/sample_composition.csv | water_common | geographical | temporary | month | 9 |  | 
+BL-S0771,Basin-lowfreq support,777,support.csv,composition | detail/sample_composition.csv | water_common | geographical | temporary | month | 10 |  | 
+BL-S0772,Basin-lowfreq support,778,support.csv,composition | detail/sample_composition.csv | water_common | geographical | temporary | month | 11 |  | 
+BL-S0773,Basin-lowfreq support,779,support.csv,composition | detail/sample_composition.csv | water_common | geographical | temporary | month | 12 |  | 
+BL-S0774,Basin-lowfreq support,780,support.csv,composition | detail/sample_composition.csv | water_common | geographical | temporary | hemisphere | N |  | 
+BL-S0775,Basin-lowfreq support,781,support.csv,composition | detail/sample_composition.csv | water_common | geographical | temporary | hemisphere | S |  | 
+BL-S0776,Basin-lowfreq support,782,support.csv,composition | detail/sample_composition.csv | water_common | geographical | final | all | all |  | 
+BL-S0777,Basin-lowfreq support,783,support.csv,composition | detail/sample_composition.csv | water_common | geographical | final | genesis_basin | EP |  | 
+BL-S0778,Basin-lowfreq support,784,support.csv,composition | detail/sample_composition.csv | water_common | geographical | final | genesis_basin | NA |  | 
+BL-S0779,Basin-lowfreq support,785,support.csv,composition | detail/sample_composition.csv | water_common | geographical | final | genesis_basin | SI |  | 
+BL-S0780,Basin-lowfreq support,786,support.csv,composition | detail/sample_composition.csv | water_common | geographical | final | genesis_basin | WP |  | 
+BL-S0781,Basin-lowfreq support,787,support.csv,composition | detail/sample_composition.csv | water_common | geographical | final | actual_basin | EP |  | 
+BL-S0782,Basin-lowfreq support,788,support.csv,composition | detail/sample_composition.csv | water_common | geographical | final | actual_basin | NA |  | 
+BL-S0783,Basin-lowfreq support,789,support.csv,composition | detail/sample_composition.csv | water_common | geographical | final | actual_basin | SI |  | 
+BL-S0784,Basin-lowfreq support,790,support.csv,composition | detail/sample_composition.csv | water_common | geographical | final | actual_basin | WP |  | 
+BL-S0785,Basin-lowfreq support,791,support.csv,composition | detail/sample_composition.csv | water_common | geographical | final | month | 1 |  | 
+BL-S0786,Basin-lowfreq support,792,support.csv,composition | detail/sample_composition.csv | water_common | geographical | final | month | 2 |  | 
+BL-S0787,Basin-lowfreq support,793,support.csv,composition | detail/sample_composition.csv | water_common | geographical | final | month | 3 |  | 
+BL-S0788,Basin-lowfreq support,794,support.csv,composition | detail/sample_composition.csv | water_common | geographical | final | month | 4 |  | 
+BL-S0789,Basin-lowfreq support,795,support.csv,composition | detail/sample_composition.csv | water_common | geographical | final | month | 7 |  | 
+BL-S0790,Basin-lowfreq support,796,support.csv,composition | detail/sample_composition.csv | water_common | geographical | final | month | 8 |  | 
+BL-S0791,Basin-lowfreq support,797,support.csv,composition | detail/sample_composition.csv | water_common | geographical | final | month | 9 |  | 
+BL-S0792,Basin-lowfreq support,798,support.csv,composition | detail/sample_composition.csv | water_common | geographical | final | month | 10 |  | 
+BL-S0793,Basin-lowfreq support,799,support.csv,composition | detail/sample_composition.csv | water_common | geographical | final | month | 11 |  | 
+BL-S0794,Basin-lowfreq support,800,support.csv,composition | detail/sample_composition.csv | water_common | geographical | final | month | 12 |  | 
+BL-S0795,Basin-lowfreq support,801,support.csv,composition | detail/sample_composition.csv | water_common | geographical | final | hemisphere | N |  | 
+BL-S0796,Basin-lowfreq support,802,support.csv,composition | detail/sample_composition.csv | water_common | geographical | final | hemisphere | S |  | 
+BL-S0797,Basin-lowfreq support,803,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | temporary | all | all |  | 
+BL-S0798,Basin-lowfreq support,804,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | temporary | genesis_basin | EP |  | 
+BL-S0799,Basin-lowfreq support,805,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | temporary | genesis_basin | NA |  | 
+BL-S0800,Basin-lowfreq support,806,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | temporary | genesis_basin | SI |  | 
+BL-S0801,Basin-lowfreq support,807,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | temporary | genesis_basin | WP |  | 
+BL-S0802,Basin-lowfreq support,808,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | temporary | actual_basin | EP |  | 
+BL-S0803,Basin-lowfreq support,809,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | temporary | actual_basin | NA |  | 
+BL-S0804,Basin-lowfreq support,810,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | temporary | actual_basin | SI |  | 
+BL-S0805,Basin-lowfreq support,811,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | temporary | actual_basin | WP |  | 
+BL-S0806,Basin-lowfreq support,812,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | temporary | month | 1 |  | 
+BL-S0807,Basin-lowfreq support,813,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | temporary | month | 2 |  | 
+BL-S0808,Basin-lowfreq support,814,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | temporary | month | 3 |  | 
+BL-S0809,Basin-lowfreq support,815,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | temporary | month | 4 |  | 
+BL-S0810,Basin-lowfreq support,816,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | temporary | month | 7 |  | 
+BL-S0811,Basin-lowfreq support,817,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | temporary | month | 8 |  | 
+BL-S0812,Basin-lowfreq support,818,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | temporary | month | 9 |  | 
+BL-S0813,Basin-lowfreq support,819,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | temporary | month | 10 |  | 
+BL-S0814,Basin-lowfreq support,820,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | temporary | month | 11 |  | 
+BL-S0815,Basin-lowfreq support,821,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | temporary | month | 12 |  | 
+BL-S0816,Basin-lowfreq support,822,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | temporary | hemisphere | N |  | 
+BL-S0817,Basin-lowfreq support,823,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | temporary | hemisphere | S |  | 
+BL-S0818,Basin-lowfreq support,824,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | final | all | all |  | 
+BL-S0819,Basin-lowfreq support,825,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | final | genesis_basin | EP |  | 
+BL-S0820,Basin-lowfreq support,826,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | final | genesis_basin | NA |  | 
+BL-S0821,Basin-lowfreq support,827,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | final | genesis_basin | SI |  | 
+BL-S0822,Basin-lowfreq support,828,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | final | genesis_basin | WP |  | 
+BL-S0823,Basin-lowfreq support,829,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | final | actual_basin | EP |  | 
+BL-S0824,Basin-lowfreq support,830,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | final | actual_basin | NA |  | 
+BL-S0825,Basin-lowfreq support,831,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | final | actual_basin | SI |  | 
+BL-S0826,Basin-lowfreq support,832,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | final | actual_basin | WP |  | 
+BL-S0827,Basin-lowfreq support,833,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | final | month | 1 |  | 
+BL-S0828,Basin-lowfreq support,834,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | final | month | 2 |  | 
+BL-S0829,Basin-lowfreq support,835,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | final | month | 3 |  | 
+BL-S0830,Basin-lowfreq support,836,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | final | month | 4 |  | 
+BL-S0831,Basin-lowfreq support,837,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | final | month | 7 |  | 
+BL-S0832,Basin-lowfreq support,838,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | final | month | 8 |  | 
+BL-S0833,Basin-lowfreq support,839,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | final | month | 9 |  | 
+BL-S0834,Basin-lowfreq support,840,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | final | month | 10 |  | 
+BL-S0835,Basin-lowfreq support,841,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | final | month | 11 |  | 
+BL-S0836,Basin-lowfreq support,842,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | final | month | 12 |  | 
+BL-S0837,Basin-lowfreq support,843,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | final | hemisphere | N |  | 
+BL-S0838,Basin-lowfreq support,844,support.csv,composition | detail/sample_composition.csv | water_common | geographical_state | final | hemisphere | S |  | 
+BL-S0839,Basin-lowfreq support,845,support.csv,composition | detail/sample_composition.csv | history48_original | raw | index | all | all |  | 
+BL-S0840,Basin-lowfreq support,846,support.csv,composition | detail/sample_composition.csv | history48_original | raw | index | genesis_basin | EP |  | 
+BL-S0841,Basin-lowfreq support,847,support.csv,composition | detail/sample_composition.csv | history48_original | raw | index | genesis_basin | NA |  | 
+BL-S0842,Basin-lowfreq support,848,support.csv,composition | detail/sample_composition.csv | history48_original | raw | index | genesis_basin | NI |  | 
+BL-S0843,Basin-lowfreq support,849,support.csv,composition | detail/sample_composition.csv | history48_original | raw | index | genesis_basin | SI |  | 
+BL-S0844,Basin-lowfreq support,850,support.csv,composition | detail/sample_composition.csv | history48_original | raw | index | genesis_basin | SP |  | 
+BL-S0845,Basin-lowfreq support,851,support.csv,composition | detail/sample_composition.csv | history48_original | raw | index | genesis_basin | WP |  | 
+BL-S0846,Basin-lowfreq support,852,support.csv,composition | detail/sample_composition.csv | history48_original | raw | index | actual_basin | EP |  | 
+BL-S0847,Basin-lowfreq support,853,support.csv,composition | detail/sample_composition.csv | history48_original | raw | index | actual_basin | NA |  | 
+BL-S0848,Basin-lowfreq support,854,support.csv,composition | detail/sample_composition.csv | history48_original | raw | index | actual_basin | NI |  | 
+BL-S0849,Basin-lowfreq support,855,support.csv,composition | detail/sample_composition.csv | history48_original | raw | index | actual_basin | SI |  | 
+BL-S0850,Basin-lowfreq support,856,support.csv,composition | detail/sample_composition.csv | history48_original | raw | index | actual_basin | SP |  | 
+BL-S0851,Basin-lowfreq support,857,support.csv,composition | detail/sample_composition.csv | history48_original | raw | index | actual_basin | WP |  | 
+BL-S0852,Basin-lowfreq support,858,support.csv,composition | detail/sample_composition.csv | history48_original | raw | index | month | 1 |  | 
+BL-S0853,Basin-lowfreq support,859,support.csv,composition | detail/sample_composition.csv | history48_original | raw | index | month | 2 |  | 
+BL-S0854,Basin-lowfreq support,860,support.csv,composition | detail/sample_composition.csv | history48_original | raw | index | month | 3 |  | 
+BL-S0855,Basin-lowfreq support,861,support.csv,composition | detail/sample_composition.csv | history48_original | raw | index | month | 4 |  | 
+BL-S0856,Basin-lowfreq support,862,support.csv,composition | detail/sample_composition.csv | history48_original | raw | index | month | 5 |  | 
+BL-S0857,Basin-lowfreq support,863,support.csv,composition | detail/sample_composition.csv | history48_original | raw | index | month | 6 |  | 
+BL-S0858,Basin-lowfreq support,864,support.csv,composition | detail/sample_composition.csv | history48_original | raw | index | month | 7 |  | 
+BL-S0859,Basin-lowfreq support,865,support.csv,composition | detail/sample_composition.csv | history48_original | raw | index | month | 8 |  | 
+BL-S0860,Basin-lowfreq support,866,support.csv,composition | detail/sample_composition.csv | history48_original | raw | index | month | 9 |  | 
+BL-S0861,Basin-lowfreq support,867,support.csv,composition | detail/sample_composition.csv | history48_original | raw | index | month | 10 |  | 
+BL-S0862,Basin-lowfreq support,868,support.csv,composition | detail/sample_composition.csv | history48_original | raw | index | month | 11 |  | 
+BL-S0863,Basin-lowfreq support,869,support.csv,composition | detail/sample_composition.csv | history48_original | raw | index | month | 12 |  | 
+BL-S0864,Basin-lowfreq support,870,support.csv,composition | detail/sample_composition.csv | history48_original | raw | index | hemisphere | N |  | 
+BL-S0865,Basin-lowfreq support,871,support.csv,composition | detail/sample_composition.csv | history48_original | raw | index | hemisphere | S |  | 
+BL-S0866,Basin-lowfreq support,872,support.csv,composition | detail/sample_composition.csv | history48_expanded | raw | index | all | all |  | 
+BL-S0867,Basin-lowfreq support,873,support.csv,composition | detail/sample_composition.csv | history48_expanded | raw | index | genesis_basin | EP |  | 
+BL-S0868,Basin-lowfreq support,874,support.csv,composition | detail/sample_composition.csv | history48_expanded | raw | index | genesis_basin | NA |  | 
+BL-S0869,Basin-lowfreq support,875,support.csv,composition | detail/sample_composition.csv | history48_expanded | raw | index | genesis_basin | NI |  | 
+BL-S0870,Basin-lowfreq support,876,support.csv,composition | detail/sample_composition.csv | history48_expanded | raw | index | genesis_basin | SA |  | 
+BL-S0871,Basin-lowfreq support,877,support.csv,composition | detail/sample_composition.csv | history48_expanded | raw | index | genesis_basin | SI |  | 
+BL-S0872,Basin-lowfreq support,878,support.csv,composition | detail/sample_composition.csv | history48_expanded | raw | index | genesis_basin | SP |  | 
+BL-S0873,Basin-lowfreq support,879,support.csv,composition | detail/sample_composition.csv | history48_expanded | raw | index | genesis_basin | WP |  | 
+BL-S0874,Basin-lowfreq support,880,support.csv,composition | detail/sample_composition.csv | history48_expanded | raw | index | actual_basin | EP |  | 
+BL-S0875,Basin-lowfreq support,881,support.csv,composition | detail/sample_composition.csv | history48_expanded | raw | index | actual_basin | NA |  | 
+BL-S0876,Basin-lowfreq support,882,support.csv,composition | detail/sample_composition.csv | history48_expanded | raw | index | actual_basin | NI |  | 
+BL-S0877,Basin-lowfreq support,883,support.csv,composition | detail/sample_composition.csv | history48_expanded | raw | index | actual_basin | SA |  | 
+BL-S0878,Basin-lowfreq support,884,support.csv,composition | detail/sample_composition.csv | history48_expanded | raw | index | actual_basin | SI |  | 
+BL-S0879,Basin-lowfreq support,885,support.csv,composition | detail/sample_composition.csv | history48_expanded | raw | index | actual_basin | SP |  | 
+BL-S0880,Basin-lowfreq support,886,support.csv,composition | detail/sample_composition.csv | history48_expanded | raw | index | actual_basin | WP |  | 
+BL-S0881,Basin-lowfreq support,887,support.csv,composition | detail/sample_composition.csv | history48_expanded | raw | index | month | 1 |  | 
+BL-S0882,Basin-lowfreq support,888,support.csv,composition | detail/sample_composition.csv | history48_expanded | raw | index | month | 2 |  | 
+BL-S0883,Basin-lowfreq support,889,support.csv,composition | detail/sample_composition.csv | history48_expanded | raw | index | month | 3 |  | 
+BL-S0884,Basin-lowfreq support,890,support.csv,composition | detail/sample_composition.csv | history48_expanded | raw | index | month | 4 |  | 
+BL-S0885,Basin-lowfreq support,891,support.csv,composition | detail/sample_composition.csv | history48_expanded | raw | index | month | 5 |  | 
+BL-S0886,Basin-lowfreq support,892,support.csv,composition | detail/sample_composition.csv | history48_expanded | raw | index | month | 6 |  | 
+BL-S0887,Basin-lowfreq support,893,support.csv,composition | detail/sample_composition.csv | history48_expanded | raw | index | month | 7 |  | 
+BL-S0888,Basin-lowfreq support,894,support.csv,composition | detail/sample_composition.csv | history48_expanded | raw | index | month | 8 |  | 
+BL-S0889,Basin-lowfreq support,895,support.csv,composition | detail/sample_composition.csv | history48_expanded | raw | index | month | 9 |  | 
+BL-S0890,Basin-lowfreq support,896,support.csv,composition | detail/sample_composition.csv | history48_expanded | raw | index | month | 10 |  | 
+BL-S0891,Basin-lowfreq support,897,support.csv,composition | detail/sample_composition.csv | history48_expanded | raw | index | month | 11 |  | 
+BL-S0892,Basin-lowfreq support,898,support.csv,composition | detail/sample_composition.csv | history48_expanded | raw | index | month | 12 |  | 
+BL-S0893,Basin-lowfreq support,899,support.csv,composition | detail/sample_composition.csv | history48_expanded | raw | index | hemisphere | N |  | 
+BL-S0894,Basin-lowfreq support,900,support.csv,composition | detail/sample_composition.csv | history48_expanded | raw | index | hemisphere | S |  | 
+BL-S0895,Basin-lowfreq support,901,support.csv,deletion support | detail/leave_one_basin_out_support.csv | raw |  |  |  |  | ALL | original80_unweighted
+BL-S0896,Basin-lowfreq support,902,support.csv,deletion support | detail/leave_one_basin_out_support.csv | common |  |  |  |  | ALL | supported74_unweighted
+BL-S0897,Basin-lowfreq support,903,support.csv,deletion support | detail/leave_one_basin_out_support.csv | common |  |  |  |  | ALL | geographical
+BL-S0898,Basin-lowfreq support,904,support.csv,deletion support | detail/leave_one_basin_out_support.csv | common |  |  |  |  | ALL | geographical_state
+BL-S0899,Basin-lowfreq support,905,support.csv,deletion support | detail/leave_one_basin_out_support.csv | raw |  |  |  |  | EP | original80_unweighted
+BL-S0900,Basin-lowfreq support,906,support.csv,deletion support | detail/leave_one_basin_out_support.csv | common |  |  |  |  | EP | supported74_unweighted
+BL-S0901,Basin-lowfreq support,907,support.csv,deletion support | detail/leave_one_basin_out_support.csv | common |  |  |  |  | EP | geographical
+BL-S0902,Basin-lowfreq support,908,support.csv,deletion support | detail/leave_one_basin_out_support.csv | common |  |  |  |  | EP | geographical_state
+BL-S0903,Basin-lowfreq support,909,support.csv,deletion support | detail/leave_one_basin_out_support.csv | raw |  |  |  |  | NA | original80_unweighted
+BL-S0904,Basin-lowfreq support,910,support.csv,deletion support | detail/leave_one_basin_out_support.csv | common |  |  |  |  | NA | supported74_unweighted
+BL-S0905,Basin-lowfreq support,911,support.csv,deletion support | detail/leave_one_basin_out_support.csv | common |  |  |  |  | NA | geographical
+BL-S0906,Basin-lowfreq support,912,support.csv,deletion support | detail/leave_one_basin_out_support.csv | common |  |  |  |  | NA | geographical_state
+BL-S0907,Basin-lowfreq support,913,support.csv,deletion support | detail/leave_one_basin_out_support.csv | raw |  |  |  |  | NI | original80_unweighted
+BL-S0908,Basin-lowfreq support,914,support.csv,deletion support | detail/leave_one_basin_out_support.csv | common |  |  |  |  | NI | supported74_unweighted
+BL-S0909,Basin-lowfreq support,915,support.csv,deletion support | detail/leave_one_basin_out_support.csv | common |  |  |  |  | NI | geographical
+BL-S0910,Basin-lowfreq support,916,support.csv,deletion support | detail/leave_one_basin_out_support.csv | common |  |  |  |  | NI | geographical_state
+BL-S0911,Basin-lowfreq support,917,support.csv,deletion support | detail/leave_one_basin_out_support.csv | raw |  |  |  |  | SA | original80_unweighted
+BL-S0912,Basin-lowfreq support,918,support.csv,deletion support | detail/leave_one_basin_out_support.csv | common |  |  |  |  | SA | supported74_unweighted
+BL-S0913,Basin-lowfreq support,919,support.csv,deletion support | detail/leave_one_basin_out_support.csv | common |  |  |  |  | SA | geographical
+BL-S0914,Basin-lowfreq support,920,support.csv,deletion support | detail/leave_one_basin_out_support.csv | common |  |  |  |  | SA | geographical_state
+BL-S0915,Basin-lowfreq support,921,support.csv,deletion support | detail/leave_one_basin_out_support.csv | raw |  |  |  |  | SI | original80_unweighted
+BL-S0916,Basin-lowfreq support,922,support.csv,deletion support | detail/leave_one_basin_out_support.csv | common |  |  |  |  | SI | supported74_unweighted
+BL-S0917,Basin-lowfreq support,923,support.csv,deletion support | detail/leave_one_basin_out_support.csv | common |  |  |  |  | SI | geographical
+BL-S0918,Basin-lowfreq support,924,support.csv,deletion support | detail/leave_one_basin_out_support.csv | common |  |  |  |  | SI | geographical_state
+BL-S0919,Basin-lowfreq support,925,support.csv,deletion support | detail/leave_one_basin_out_support.csv | raw |  |  |  |  | SP | original80_unweighted
+BL-S0920,Basin-lowfreq support,926,support.csv,deletion support | detail/leave_one_basin_out_support.csv | common |  |  |  |  | SP | supported74_unweighted
+BL-S0921,Basin-lowfreq support,927,support.csv,deletion support | detail/leave_one_basin_out_support.csv | common |  |  |  |  | SP | geographical
+BL-S0922,Basin-lowfreq support,928,support.csv,deletion support | detail/leave_one_basin_out_support.csv | common |  |  |  |  | SP | geographical_state
+BL-S0923,Basin-lowfreq support,929,support.csv,deletion support | detail/leave_one_basin_out_support.csv | raw |  |  |  |  | WP | original80_unweighted
+BL-S0924,Basin-lowfreq support,930,support.csv,deletion support | detail/leave_one_basin_out_support.csv | common |  |  |  |  | WP | supported74_unweighted
+BL-S0925,Basin-lowfreq support,931,support.csv,deletion support | detail/leave_one_basin_out_support.csv | common |  |  |  |  | WP | geographical
+BL-S0926,Basin-lowfreq support,932,support.csv,deletion support | detail/leave_one_basin_out_support.csv | common |  |  |  |  | WP | geographical_state
+BL-S0927,Basin-lowfreq support,933,support.csv,deletion support | detail/leave_one_basin_out_support.csv | raw |  |  |  |  | ALL | raw
+BL-S0928,Basin-lowfreq support,934,support.csv,deletion support | detail/leave_one_basin_out_support.csv | common |  |  |  |  | ALL | common_raw
+BL-S0929,Basin-lowfreq support,935,support.csv,deletion support | detail/leave_one_basin_out_support.csv | common |  |  |  |  | ALL | background_adjusted
+BL-S0930,Basin-lowfreq support,936,support.csv,deletion support | detail/leave_one_basin_out_support.csv | raw |  |  |  |  | EP | raw
+BL-S0931,Basin-lowfreq support,937,support.csv,deletion support | detail/leave_one_basin_out_support.csv | common |  |  |  |  | EP | common_raw
+BL-S0932,Basin-lowfreq support,938,support.csv,deletion support | detail/leave_one_basin_out_support.csv | common |  |  |  |  | EP | background_adjusted
+BL-S0933,Basin-lowfreq support,939,support.csv,deletion support | detail/leave_one_basin_out_support.csv | raw |  |  |  |  | NA | raw
+BL-S0934,Basin-lowfreq support,940,support.csv,deletion support | detail/leave_one_basin_out_support.csv | common |  |  |  |  | NA | common_raw
+BL-S0935,Basin-lowfreq support,941,support.csv,deletion support | detail/leave_one_basin_out_support.csv | common |  |  |  |  | NA | background_adjusted
+BL-S0936,Basin-lowfreq support,942,support.csv,deletion support | detail/leave_one_basin_out_support.csv | raw |  |  |  |  | NI | raw
+BL-S0937,Basin-lowfreq support,943,support.csv,deletion support | detail/leave_one_basin_out_support.csv | common |  |  |  |  | NI | common_raw
+BL-S0938,Basin-lowfreq support,944,support.csv,deletion support | detail/leave_one_basin_out_support.csv | common |  |  |  |  | NI | background_adjusted
+BL-S0939,Basin-lowfreq support,945,support.csv,deletion support | detail/leave_one_basin_out_support.csv | raw |  |  |  |  | SI | raw
+BL-S0940,Basin-lowfreq support,946,support.csv,deletion support | detail/leave_one_basin_out_support.csv | common |  |  |  |  | SI | common_raw
+BL-S0941,Basin-lowfreq support,947,support.csv,deletion support | detail/leave_one_basin_out_support.csv | common |  |  |  |  | SI | background_adjusted
+BL-S0942,Basin-lowfreq support,948,support.csv,deletion support | detail/leave_one_basin_out_support.csv | raw |  |  |  |  | SP | raw
+BL-S0943,Basin-lowfreq support,949,support.csv,deletion support | detail/leave_one_basin_out_support.csv | common |  |  |  |  | SP | common_raw
+BL-S0944,Basin-lowfreq support,950,support.csv,deletion support | detail/leave_one_basin_out_support.csv | common |  |  |  |  | SP | background_adjusted
+BL-S0945,Basin-lowfreq support,951,support.csv,deletion support | detail/leave_one_basin_out_support.csv | raw |  |  |  |  | WP | raw
+BL-S0946,Basin-lowfreq support,952,support.csv,deletion support | detail/leave_one_basin_out_support.csv | common |  |  |  |  | WP | common_raw
+BL-S0947,Basin-lowfreq support,953,support.csv,deletion support | detail/leave_one_basin_out_support.csv | common |  |  |  |  | WP | background_adjusted
+BL-S0948,Basin-lowfreq support,954,support.csv,deletion support | detail/leave_one_basin_out_support.csv | raw |  |  |  |  | SA | raw
+BL-S0949,Basin-lowfreq support,955,support.csv,deletion support | detail/leave_one_basin_out_support.csv | common |  |  |  |  | SA | common_raw
+BL-S0950,Basin-lowfreq support,956,support.csv,deletion support | detail/leave_one_basin_out_support.csv | common |  |  |  |  | SA | background_adjusted
+BL-S0951,Basin-lowfreq support,957,support.csv,fit diagnostics | detail/adjustment_diagnostics.csv |  |  |  |  |  | ALL | geographical
+BL-S0952,Basin-lowfreq support,958,support.csv,fit diagnostics | detail/adjustment_diagnostics.csv |  |  |  |  |  | ALL | geographical_state
+BL-S0953,Basin-lowfreq support,959,support.csv,fit diagnostics | detail/adjustment_diagnostics.csv |  |  |  |  |  | EP | geographical
+BL-S0954,Basin-lowfreq support,960,support.csv,fit diagnostics | detail/adjustment_diagnostics.csv |  |  |  |  |  | EP | geographical_state
+BL-S0955,Basin-lowfreq support,961,support.csv,fit diagnostics | detail/adjustment_diagnostics.csv |  |  |  |  |  | NA | geographical
+BL-S0956,Basin-lowfreq support,962,support.csv,fit diagnostics | detail/adjustment_diagnostics.csv |  |  |  |  |  | NA | geographical_state
+BL-S0957,Basin-lowfreq support,963,support.csv,fit diagnostics | detail/adjustment_diagnostics.csv |  |  |  |  |  | SI | geographical
+BL-S0958,Basin-lowfreq support,964,support.csv,fit diagnostics | detail/adjustment_diagnostics.csv |  |  |  |  |  | SI | geographical_state
+BL-S0959,Basin-lowfreq support,965,support.csv,fit diagnostics | detail/adjustment_diagnostics.csv |  |  |  |  |  | WP | geographical
+BL-S0960,Basin-lowfreq support,966,support.csv,fit diagnostics | detail/adjustment_diagnostics.csv |  |  |  |  |  | WP | geographical_state
+BL-S0961,Basin-lowfreq support,967,support.csv,fit diagnostics | detail/adjustment_diagnostics.csv |  |  |  |  |  | ALL | background_adjusted
+BL-S0962,Basin-lowfreq support,968,support.csv,fit diagnostics | detail/adjustment_diagnostics.csv |  |  |  |  |  | EP | background_adjusted
+BL-S0963,Basin-lowfreq support,969,support.csv,fit diagnostics | detail/adjustment_diagnostics.csv |  |  |  |  |  | NA | background_adjusted
+BL-S0964,Basin-lowfreq support,970,support.csv,fit diagnostics | detail/adjustment_diagnostics.csv |  |  |  |  |  | NI | background_adjusted
+BL-S0965,Basin-lowfreq support,971,support.csv,fit diagnostics | detail/adjustment_diagnostics.csv |  |  |  |  |  | SI | background_adjusted
+BL-S0966,Basin-lowfreq support,972,support.csv,fit diagnostics | detail/adjustment_diagnostics.csv |  |  |  |  |  | SP | background_adjusted
+BL-S0967,Basin-lowfreq support,973,support.csv,fit diagnostics | detail/adjustment_diagnostics.csv |  |  |  |  |  | WP | background_adjusted
+BL-S0968,Basin-lowfreq support,974,support.csv,energy refits | detail/energy/fit_status.csv |  |  |  |  |  | ALL | 
+BL-S0969,Basin-lowfreq support,975,support.csv,energy refits | detail/energy/fit_status.csv |  |  |  |  |  | EP | 
+BL-S0970,Basin-lowfreq support,976,support.csv,energy refits | detail/energy/fit_status.csv |  |  |  |  |  | NA | 
+BL-S0971,Basin-lowfreq support,977,support.csv,energy refits | detail/energy/fit_status.csv |  |  |  |  |  | NI | 
+BL-S0972,Basin-lowfreq support,978,support.csv,energy refits | detail/energy/fit_status.csv |  |  |  |  |  | SI | 
+BL-S0973,Basin-lowfreq support,979,support.csv,energy refits | detail/energy/fit_status.csv |  |  |  |  |  | SP | 
+BL-S0974,Basin-lowfreq support,980,support.csv,energy refits | detail/energy/fit_status.csv |  |  |  |  |  | WP | 
+BL-S0975,Basin-lowfreq support,981,support.csv,spatial coverage | detail/lowfreq_spatial_support.csv | common |  |  | region | inner |  | 
+BL-S0976,Basin-lowfreq support,982,support.csv,spatial coverage | detail/lowfreq_spatial_support.csv | common |  |  | region | outer |  | 
+BL-S0977,Basin-lowfreq support,983,support.csv,implementation | README.md |  |  |  |  | Coordinates |  | 
+BL-S0978,Basin-lowfreq support,984,support.csv,implementation | README.md |  |  |  |  | Reference |  | 
+BL-S0979,Basin-lowfreq support,985,support.csv,implementation | README.md |  |  |  |  | Transform |  | 
+BL-S0980,Basin-lowfreq support,986,support.csv,implementation | README.md |  |  |  |  | Energy |  | 
+BL-S0981,Basin-lowfreq support,987,support.csv,implementation | README.md |  |  |  |  | Temperature |  | 
+BL-S0982,Basin-lowfreq support,988,support.csv,implementation | README.md |  |  |  |  | Wind matching |  | 
+BL-S0983,Basin-lowfreq support,989,support.csv,implementation | README.md |  |  |  |  | Spatial comparison |  | 
+BL-S0984,Basin-lowfreq support,990,support.csv,implementation | README.md |  |  |  |  | Reproduction |  | 
+BL-S0985,Basin-lowfreq support,991,support.csv,file index | detail/adjustment_diagnostics.csv |  |  |  |  | adjustment_diagnostics |  | 
+BL-S0986,Basin-lowfreq support,992,support.csv,file index | detail/baseline_reproduction.csv |  |  |  |  | baseline_reproduction |  | 
+BL-S0987,Basin-lowfreq support,993,support.csv,file index | detail/composition/archived_balance.csv |  |  |  |  | archived_balance |  | 
+BL-S0988,Basin-lowfreq support,994,support.csv,file index | detail/composition/concentration.csv |  |  |  |  | concentration |  | 
+BL-S0989,Basin-lowfreq support,995,support.csv,file index | detail/composition/environment_trajectory_audit.csv |  |  |  |  | environment_trajectory_audit |  | 
+BL-S0990,Basin-lowfreq support,996,support.csv,file index | detail/composition/environment_trajectory_composition.csv |  |  |  |  | environment_trajectory_composition |  | 
+BL-S0991,Basin-lowfreq support,997,support.csv,file index | detail/composition/existing_pressure_region_shift_checks.csv |  |  |  |  | existing_pressure_region_shift_checks |  | 
+BL-S0992,Basin-lowfreq support,998,support.csv,file index | detail/composition/existing_time_window_checks.csv |  |  |  |  | existing_time_window_checks |  | 
+BL-S0993,Basin-lowfreq support,999,support.csv,file index | detail/composition/genesis_counts.csv |  |  |  |  | genesis_counts |  | 
+BL-S0994,Basin-lowfreq support,1000,support.csv,file index | detail/composition/lowfreq_cache_metadata.csv |  |  |  |  | lowfreq_cache_metadata |  | 
+BL-S0995,Basin-lowfreq support,1001,support.csv,file index | detail/composition/matched_records.csv |  |  |  |  | matched_records |  | 
+BL-S0996,Basin-lowfreq support,1002,support.csv,file index | detail/composition/pair_shifts.csv |  |  |  |  | pair_shifts |  | 
+BL-S0997,Basin-lowfreq support,1003,support.csv,file index | detail/composition/unit_weights.csv |  |  |  |  | unit_weights |  | 
+BL-S0998,Basin-lowfreq support,1004,support.csv,file index | detail/energy/adjustment_diagnostics.csv |  |  |  |  | adjustment_diagnostics |  | 
+BL-S0999,Basin-lowfreq support,1005,support.csv,file index | detail/energy/balance.csv |  |  |  |  | balance |  | 
+BL-S1000,Basin-lowfreq support,1006,support.csv,file index | detail/energy/contrasts.csv |  |  |  |  | contrasts |  | 
+BL-S1001,Basin-lowfreq support,1007,support.csv,file index | detail/energy/exclusions.csv |  |  |  |  | exclusions |  | 
+BL-S1002,Basin-lowfreq support,1008,support.csv,file index | detail/energy/fit_status.csv |  |  |  |  | fit_status |  | 
+BL-S1003,Basin-lowfreq support,1009,support.csv,file index | detail/energy/support.csv |  |  |  |  | support |  | 
+BL-S1004,Basin-lowfreq support,1010,support.csv,file index | detail/energy/weights.csv |  |  |  |  | weights |  | 
+BL-S1005,Basin-lowfreq support,1011,support.csv,file index | detail/leave_one_basin_out_contrasts.csv |  |  |  |  | leave_one_basin_out_contrasts |  | 
+BL-S1006,Basin-lowfreq support,1012,support.csv,file index | detail/leave_one_basin_out_support.csv |  |  |  |  | leave_one_basin_out_support |  | 
+BL-S1007,Basin-lowfreq support,1013,support.csv,file index | detail/lowfreq/radial_support.csv |  |  |  |  | radial_support |  | 
+BL-S1008,Basin-lowfreq support,1014,support.csv,file index | detail/lowfreq_spatial_contrasts.csv |  |  |  |  | lowfreq_spatial_contrasts |  | 
+BL-S1009,Basin-lowfreq support,1015,support.csv,file index | detail/lowfreq_spatial_support.csv |  |  |  |  | lowfreq_spatial_support |  | 
+BL-S1010,Basin-lowfreq support,1016,support.csv,file index | detail/lowfreq_temperature_structure.csv |  |  |  |  | lowfreq_temperature_structure |  | 
+BL-S1011,Basin-lowfreq support,1017,support.csv,file index | detail/paired_basin_month_audit.csv |  |  |  |  | paired_basin_month_audit |  | 
+BL-S1012,Basin-lowfreq support,1018,support.csv,file index | detail/retained_basin_weights.csv |  |  |  |  | retained_basin_weights |  | 
+BL-S1013,Basin-lowfreq support,1019,support.csv,file index | detail/sample_composition.csv |  |  |  |  | sample_composition |  | 
+BL-S1014,Basin-lowfreq support,1020,support.csv,file index | detail/water/adjustment_diagnostics.csv |  |  |  |  | adjustment_diagnostics |  | 
+BL-S1015,Basin-lowfreq support,1021,support.csv,file index | detail/water/balance.csv |  |  |  |  | balance |  | 
+BL-S1016,Basin-lowfreq support,1022,support.csv,file index | detail/water/baseline_check.csv |  |  |  |  | baseline_check |  | 
+BL-S1017,Basin-lowfreq support,1023,support.csv,file index | detail/water/contrasts.csv |  |  |  |  | contrasts |  | 
+BL-S1018,Basin-lowfreq support,1024,support.csv,file index | detail/water/draw_status.csv |  |  |  |  | draw_status |  | 
+BL-S1019,Basin-lowfreq support,1025,support.csv,file index | detail/water/membership.csv |  |  |  |  | membership |  | 
+BL-S1020,Basin-lowfreq support,1026,support.csv,file index | detail/water/support.csv |  |  |  |  | support |  | 
+BL-S1021,Basin-lowfreq support,1027,support.csv,file index | detail/water/weights.csv |  |  |  |  | weights |  | 
+BL-S1022,Basin-lowfreq support,1028,support.csv,file index | detail/water_resampling.json |  |  |  |  | water_resampling |  | 
+BL-S1023,Basin-lowfreq support,1029,support.csv,file index | detail/within_wp_sid.csv |  |  |  |  | within_wp_sid |  | 

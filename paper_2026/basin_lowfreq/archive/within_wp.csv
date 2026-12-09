@@ -1,0 +1,4 @@
+﻿entry_id,metric,estimate,ci_lower,ci_upper,n_sid,n_pairs,unit,target,direction,global_mean,leave_WP_out_mean
+BI-WP01,gross_outward_difference,0.5988124005684102,-0.6639895913134135,1.8340305686612168,22,22,10^12 kg,within-WP descriptive contrast,temporary minus final departure,-0.9643464526053152,-1.5572687762229351
+BI-WP02,outward_humidity_contribution,0.282909886627717,-0.0686987280254152,0.674719000286718,22,22,10^12 kg,within-WP descriptive contrast,temporary minus final departure,0.3886671362570442,0.42878195508196154
+BI-WP03,outward_relative_motion_contribution,0.31590251394069324,-1.1403236738730234,1.6777912413458769,22,22,10^12 kg,within-WP descriptive contrast,temporary minus final departure,-1.3530135888623593,-1.986050731304896
