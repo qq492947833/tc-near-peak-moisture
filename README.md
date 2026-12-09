@@ -1,5 +1,7 @@
 # Near-peak tropical cyclone departures and returns
 
+[Publication figures](https://github.com/qq492947833/tc-near-peak-moisture/releases/tag/figures-20261210-s11-r01) include the compact Supplementary Figure 11. See the [plotting instructions](paper_2026/basin_lowfreq/S11.md) and [standalone inputs and code](https://github.com/qq492947833/tc-near-peak-moisture/releases/download/figures-20261210-s11-r01/s11-replay.zip). The v2.1.8 packages retain the original rendering.
+
 ## [v2.1.8 — Basin influence and wind-matched low-frequency structure](https://github.com/qq492947833/tc-near-peak-moisture/releases/tag/v2.1.8)
 
 Supplementary Data 1 adds three worksheets, **Basin influence**, **Lowfreq spatial contrasts** and **Basin-lowfreq support**. The original analyses, land-contact and ascent-duration records retain their identifiers. The CSV archive includes detailed support, uncertainty and the entry index.

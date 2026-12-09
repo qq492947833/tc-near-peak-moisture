@@ -14,7 +14,7 @@ import numpy as np
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parent
-WIDTH, HEIGHT, DPI = 180, 138, 900
+WIDTH, HEIGHT, DPI = 180, 131, 900
 INK, GREEN, ORANGE = "#233A46", "#418D79", "#CC7445"
 REGIONS = ("0–300", "300–800", "inner minus outer")
 SCOPES = ("B_common", "C_common", "D_paired")
@@ -122,8 +122,6 @@ def main():
         label(x-11,y+49,k,fontsize=10,fontweight="bold")
         label(x-6.3,y+49,title)
         return ax
-    label(90,133,"Wind-matched  ·  700 hPa  ·  >16 d       108 cyclones  ·  115 events  ·  165 matched wind-bin pairs",
-          ha="center")
     a=rect("a",16,76,"Dry APE")
     b=rect("b",105,76,"APE → KE conversion")
     c=rect("c",16,13,"Temperature anomaly")

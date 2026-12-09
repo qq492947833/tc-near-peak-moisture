@@ -1,5 +1,7 @@
 # Basin influence and low-frequency spatial structure
 
+[Publication figures](https://github.com/qq492947833/tc-near-peak-moisture/releases/tag/figures-20261210-s11-r01) include the compact Supplementary Figure 11. See the [plotting instructions](S11.md) and [standalone inputs and code](https://github.com/qq492947833/tc-near-peak-moisture/releases/download/figures-20261210-s11-r01/s11-replay.zip). The v2.1.8 packages retain the original rendering.
+
 [Download the derived inputs and code](https://github.com/qq492947833/tc-near-peak-moisture/releases/download/v2.1.8/basin-lowfreq-replay-v2.1.8.zip). Extract the archive and run the following commands at its root. Use Python 3.11 with the [numerical dependencies](stats/requirements.txt). Figure export also uses Matplotlib, Pillow and Arial. Install lxml for the optional archive verification. The public verifier requires an exact match to every approved member digest.
 
 ```sh
